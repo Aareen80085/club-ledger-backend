@@ -19,6 +19,9 @@ import org.springframework.security.core.userdetails.*;
 import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
 import org.springframework.security.web.SecurityFilterChain;
 import org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter;
+import org.springframework.web.cors.CorsConfiguration;
+import org.springframework.web.cors.CorsConfigurationSource;
+import org.springframework.web.cors.UrlBasedCorsConfigurationSource;
 import org.springframework.stereotype.Component;
 import org.springframework.web.filter.OncePerRequestFilter;
 import jakarta.servlet.FilterChain;
@@ -75,7 +78,8 @@ public class Portal {
     @Bean SecurityFilterChain security(HttpSecurity http,
                                        @Value("${app.ratelimit.max-requests:10}") int maxRequests,
                                        @Value("${app.ratelimit.window-seconds:60}") int windowSeconds) throws Exception {
-        return http.authorizeHttpRequests(a -> a.requestMatchers(
+        return http.cors(c -> c.configurationSource(corsConfigurationSource()))
+            .authorizeHttpRequests(a -> a.requestMatchers(
                 "/", "/index.html", "/login.html", "/login", "/student", "/dean", "/finance",
                 "/portal.js", "/*.js", "/*.css", "/favicon.ico", "/api/session",
                 "/api/register", "/api/staff-login", "/api/classification",
@@ -97,6 +101,18 @@ public class Portal {
                     res.getWriter().write("{\"message\":\"" + msg + "\"}");
                 }))
             .logout(l -> l.logoutSuccessHandler((req,res,auth) -> res.setStatus(204))).build();
+    }
+
+    @Bean
+    CorsConfigurationSource corsConfigurationSource() {
+        CorsConfiguration config = new CorsConfiguration();
+        config.setAllowedOriginPatterns(List.of("*"));
+        config.setAllowedMethods(List.of("GET", "POST", "PUT", "DELETE", "OPTIONS"));
+        config.setAllowedHeaders(List.of("*"));
+        config.setAllowCredentials(true);
+        UrlBasedCorsConfigurationSource source = new UrlBasedCorsConfigurationSource();
+        source.registerCorsConfiguration("/**", config);
+        return source;
     }
 
     @Bean

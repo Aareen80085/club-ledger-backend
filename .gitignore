@@ -1,0 +1,7 @@
+target/
+data/
+backups/
+.DS_Store
+frontend/
+*.iml
+.idea/
