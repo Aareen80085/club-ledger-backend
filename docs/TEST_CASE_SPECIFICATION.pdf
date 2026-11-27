@@ -1,0 +1,1924 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R 20 0 R 22 0 R] /Count 9 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Length 4945 >>
+stream
+0.12 0.25 0.38 rg BT /F2 8 Tf 38 590 Td (CAMPUS CLUB GRANTS & BUDGET APPROVAL PORTAL) Tj ET
+0.75 0.80 0.84 RG 0.5 w 38 584 m 754 584 l S
+0.100 0.280 0.420 rg BT /F2 19.00 Tf 38.00 545.00 Td (Test Case Specification Document) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.70 Tf 38.00 527.30 Td (Campus Club Grants & Budget Approval Portal \(club-ledger\)) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 513.30 Td (* Project: Campus Club Grants & Budget Approval Portal \(campus:club-ledger\)) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 501.30 Td (* Version: 1.0.0) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 489.30 Td (* Date: 2026-11-27) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 477.30 Td (* Status: Released / Ready for QA Execution & Project Submission) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 465.30 Td (* Target Stack: Spring Boot 3.3.5, Spring Security 6, Spring Data JPA, Flyway, H2 \(Dev/Test\) / Supabase PostgreSQL \(Prod\), Vanilla Web / Angular 20.3) Tj ET
+0.100 0.280 0.420 rg BT /F2 14.00 Tf 38.00 445.30 Td (Table of Contents) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 428.30 Td (- Project Overview) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 416.30 Td (- Scope and Out-of-Scope Items) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 404.30 Td (- Test Assumptions and Prerequisites) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 392.30 Td (- Test Environment Requirements) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 380.30 Td (- User Roles and Permissions Matrix) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 368.30 Td (- Defect Severity and Status Definitions) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 356.30 Td (- Comprehensive Functional, Security, Validation & Boundary Test Cases) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 344.30 Td (* 7.1 Authentication, Registration Approval & RBAC \(AUTH\)) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 332.30 Td (* 7.2 Admin / Dean User Management \(USER\)) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 320.30 Td (* 7.3 Club Proposals & Anti-Exploit Locks \(PROP\)) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 308.30 Td (* 7.4 Dean Adjudication, Escrow & Digital Signatures \(DEAN\)) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 296.30 Td (* 7.5 Finance Disbursement & Reconciliation \(FIN\)) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 284.30 Td (* 7.6 System, Health, Flyway & Scheduled Backups \(SYS\)) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 272.30 Td (* 7.7 Frontend UI, Wizard, Dark Mode & Signature Pad \(UI\)) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 260.30 Td (- Dedicated REST API Test Table) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 248.30 Td (- End-to-End \(E2E\) Test Scenarios) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 236.30 Td (- Regression Test Checklist) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 224.30 Td (- Requirements Traceability Matrix \(RTM\)) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 212.30 Td (- Missing Requirements, Ambiguities & Assumptions) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 200.30 Td (- Suggested Automation Candidates & Execution Strategy) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 188.30 Td (- Test Coverage and Execution Summary) Tj ET
+0.100 0.280 0.420 rg BT /F2 14.00 Tf 38.00 168.30 Td (1. Project Overview) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.70 Tf 38.00 150.60 Td (The Campus Club Grants & Budget Approval Portal \(club-ledger\) is a multi-role institutional governance web application for managing university student club event) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.70 Tf 38.00 139.90 Td (funding. It connects three distinct campus stakeholders:) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 125.90 Td (- Club Executives \(STUDENT\): Submit 7-section event grant proposals with itemized budgets via a 6-step wizard, track approval status, view their dynamic 6-digit Handover) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 115.90 Td (  OTP, and submit post-event reconciliation.) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 103.90 Td (- Dean of Student Affairs \(DEAN / ADMIN\): Approves or rejects newly registered student accounts, triages proposals, adjusts approved grant amounts with atomic escrow locks,) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 93.90 Td (  and attaches a digital approval signature.) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 81.90 Td (- University Finance & Bursar Desk \(FINANCE / STOREROOM\): Verifies the student treasurer's roll number and 6-digit Handover OTP before releasing funds.) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.70 Tf 38.00 69.20 Td (The backend is built with Spring Boot 3.3.5, Spring Security 6 \(session + CSRF + BCrypt\), Spring Data JPA, and Flyway \(V1init.sql\), supporting H2 in dev/test and) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.70 Tf 38.00 58.50 Td (PostgreSQL \(Supabase\) in prod.) Tj ET
+0.42 0.48 0.53 rg BT /F1 7 Tf 710 17 Td (Page 1 of 9) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 792 612] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 7125 >>
+stream
+0.12 0.25 0.38 rg BT /F2 8 Tf 38 590 Td (CAMPUS CLUB GRANTS & BUDGET APPROVAL PORTAL) Tj ET
+0.75 0.80 0.84 RG 0.5 w 38 584 m 754 584 l S
+0.100 0.280 0.420 rg BT /F2 14.00 Tf 38.00 550.00 Td (2. Scope and Out-of-Scope Items) Tj ET
+0.080 0.390 0.490 rg BT /F2 11.00 Tf 38.00 528.00 Td (2.1 In-Scope) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 514.00 Td (* Authentication, Registration Approval & RBAC: Student self-registration \(PENDING until Admin/Dean approval\), Spring Security session login \(/login, /api/staff-login\),) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 504.00 Td (  CSRF protection, rate limiting \(RateLimitFilter\), and role-based endpoint guards.) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 492.00 Td (* 6-Step Event Proposal Wizard & Anti-Exploit Guards: 50-word minimum narrative validation on key sections, itemized budget line items, club officer verification \(PRESIDENT) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 482.00 Td (  / TREASURER\), single-venue/date collision lock, and 14-day delinquency lock.) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 470.00 Td (* Dean Governance & Escrow Engine: Pessimistic locking on SemesterBudgetPool, grant amount adjustment with escrow delta calculation, PNG digital signature capture and) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 460.00 Td (  storage, and proposal rejection with escrow release.) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 448.00 Td (* Finance Disbursement & Reconciliation: Dual-factor counter handover \(Treasurer Roll Number + 6-digit OTP\) and post-event reconciliation \(DISBURSED -> RECONCILED\).) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 436.00 Td (* Frontend Experience & Accessibility: Public landing page, dedicated login page, Light & Dark mode \([data-theme="dark"]\) with localStorage persistence, 7-section printable) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 426.00 Td (  Official Dossier modal, and responsive layouts.) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 414.00 Td (* Operations & Monitoring: /actuator/health, Flyway schema migrations, and scheduled H2 online backup \(DatabaseBackupScheduler\).) Tj ET
+0.080 0.390 0.490 rg BT /F2 11.00 Tf 38.00 397.00 Td (2.2 Out-of-Scope) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 383.00 Td (* Direct online bank transfers, UPI, or third-party payment gateway integration.) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 371.00 Td (* Real-time WebSocket or email/SMS push notifications for OTP delivery.) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 359.00 Td (* External university SSO / SAML / OAuth2 directory sync.) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 347.00 Td (* Multi-campus or multi-tenant isolation.) Tj ET
+0.100 0.280 0.420 rg BT /F2 14.00 Tf 38.00 327.00 Td (3. Test Assumptions and Prerequisites) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 310.00 Td (- Monetary Precision: All currency values are stored as BigDecimal \(NUMERIC\(19, 2\)\) in INR \(INR \).) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 298.00 Td (- Active Semester Configuration: portal.active-semester defaults to 2025-SPRING unless overridden by PORTAL_ACTIVE_SEMESTER.) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 286.00 Td (- CSRF Protection: All mutating HTTP requests \(POST, PUT, DELETE\) require a valid X-CSRF-TOKEN header obtained from GET /api/session \(except /h2-console/ in dev\).) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 274.00 Td (- Database Profiles: Automated tests run in dev profile against in-memory H2 \(jdbc:h2:mem:portal\); production tests run in prod profile against PostgreSQL with) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 264.00 Td (  ddl-auto=validate and Flyway enabled.) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 252.00 Td (- Seed Accounts:) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 240.00 Td (* Dev \(dev\): dean / admin123, finance / store123, aareen / password123 \(2025CSB001\).) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 228.00 Td (* Prod \(docs/supabase_seed.sql\): dean / DeanPass@2025, finance / FinancePass@2025, aareen / DeanPass@2025 \(2025CSB001\).) Tj ET
+0.100 0.280 0.420 rg BT /F2 14.00 Tf 38.00 208.00 Td (4. Test Environment Requirements) Tj ET
+0.12 0.25 0.38 rg 38.00 186.20 238.67 14.80 re f
+1.000 1.000 1.000 rg BT /F2 7.20 Tf 41.00 190.80 Td (Layer) Tj ET
+0.12 0.25 0.38 rg 276.67 186.20 238.67 14.80 re f
+1.000 1.000 1.000 rg BT /F2 7.20 Tf 279.67 190.80 Td (Component) Tj ET
+0.12 0.25 0.38 rg 515.33 186.20 238.67 14.80 re f
+1.000 1.000 1.000 rg BT /F2 7.20 Tf 518.33 190.80 Td (Specification) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 162.60 238.67 23.60 re S
+0.120 0.160 0.200 rg BT /F1 7.20 Tf 41.00 176.00 Td (Client) Tj ET
+0.62 0.69 0.75 RG 0.35 w 276.67 162.60 238.67 23.60 re S
+0.120 0.160 0.200 rg BT /F1 7.20 Tf 279.67 176.00 Td (Browsers) Tj ET
+0.62 0.69 0.75 RG 0.35 w 515.33 162.60 238.67 23.60 re S
+0.120 0.160 0.200 rg BT /F1 7.20 Tf 518.33 176.00 Td (Google Chrome 120+, Mozilla Firefox 120+, Apple Safari 17+,) Tj ET
+0.120 0.160 0.200 rg BT /F1 7.20 Tf 518.33 167.20 Td (Microsoft Edge) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 139.00 238.67 23.60 re S
+0.120 0.160 0.200 rg BT /F1 7.20 Tf 41.00 152.40 Td (Frontend) Tj ET
+0.62 0.69 0.75 RG 0.35 w 276.67 139.00 238.67 23.60 re S
+0.120 0.160 0.200 rg BT /F1 7.20 Tf 279.67 152.40 Td (Web / SPA) Tj ET
+0.62 0.69 0.75 RG 0.35 w 515.33 139.00 238.67 23.60 re S
+0.120 0.160 0.200 rg BT /F1 7.20 Tf 518.33 152.40 Td (Vanilla HTML5/CSS3/ES6 \(static/\) and Angular 20.3.36 \(frontend/\),) Tj ET
+0.120 0.160 0.200 rg BT /F1 7.20 Tf 518.33 143.60 Td (Node.js 22 LTS) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 124.20 238.67 14.80 re S
+0.120 0.160 0.200 rg BT /F1 7.20 Tf 41.00 128.80 Td (Backend) Tj ET
+0.62 0.69 0.75 RG 0.35 w 276.67 124.20 238.67 14.80 re S
+0.120 0.160 0.200 rg BT /F1 7.20 Tf 279.67 128.80 Td (Runtime & API) Tj ET
+0.62 0.69 0.75 RG 0.35 w 515.33 124.20 238.67 14.80 re S
+0.120 0.160 0.200 rg BT /F1 7.20 Tf 518.33 128.80 Td (Java 17/21 LTS, Spring Boot 3.3.5, Spring Security 6.x) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 100.60 238.67 23.60 re S
+0.120 0.160 0.200 rg BT /F1 7.20 Tf 41.00 114.00 Td (Database) Tj ET
+0.62 0.69 0.75 RG 0.35 w 276.67 100.60 238.67 23.60 re S
+0.120 0.160 0.200 rg BT /F1 7.20 Tf 279.67 114.00 Td (Persistence) Tj ET
+0.62 0.69 0.75 RG 0.35 w 515.33 100.60 238.67 23.60 re S
+0.120 0.160 0.200 rg BT /F1 7.20 Tf 518.33 114.00 Td (H2 2.2 \(Dev/Test\) & PostgreSQL 15+ / Supabase Session Pooler) Tj ET
+0.120 0.160 0.200 rg BT /F1 7.20 Tf 518.33 105.20 Td (\(Prod\) with Flyway) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 85.80 238.67 14.80 re S
+0.120 0.160 0.200 rg BT /F1 7.20 Tf 41.00 90.40 Td (Build & Test) Tj ET
+0.62 0.69 0.75 RG 0.35 w 276.67 85.80 238.67 14.80 re S
+0.120 0.160 0.200 rg BT /F1 7.20 Tf 279.67 90.40 Td (Tooling) Tj ET
+0.62 0.69 0.75 RG 0.35 w 515.33 85.80 238.67 14.80 re S
+0.120 0.160 0.200 rg BT /F1 7.20 Tf 518.33 90.40 Td (Maven 3.9+, JUnit 5, Spring MockMvc) Tj ET
+0.100 0.280 0.420 rg BT /F2 14.00 Tf 38.00 60.80 Td (5. User Roles and Permissions Matrix) Tj ET
+0.42 0.48 0.53 rg BT /F1 7 Tf 710 17 Td (Page 2 of 9) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 792 612] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 14889 >>
+stream
+0.12 0.25 0.38 rg BT /F2 8 Tf 38 590 Td (CAMPUS CLUB GRANTS & BUDGET APPROVAL PORTAL) Tj ET
+0.75 0.80 0.84 RG 0.5 w 38 584 m 754 584 l S
+0.12 0.25 0.38 rg 38.00 553.60 119.33 14.40 re f
+1.000 1.000 1.000 rg BT /F2 6.80 Tf 41.00 558.20 Td (Endpoint / Action) Tj ET
+0.12 0.25 0.38 rg 157.33 553.60 119.33 14.40 re f
+1.000 1.000 1.000 rg BT /F2 6.80 Tf 160.33 558.20 Td (Guest \(Anonymous\)) Tj ET
+0.12 0.25 0.38 rg 276.67 553.60 154.43 14.40 re f
+1.000 1.000 1.000 rg BT /F2 6.80 Tf 279.67 558.20 Td (Student \(ROLE_STUDENT\)) Tj ET
+0.12 0.25 0.38 rg 431.10 553.60 168.47 14.40 re f
+1.000 1.000 1.000 rg BT /F2 6.80 Tf 434.10 558.20 Td (Dean / Admin \(ROLE_DEAN\)) Tj ET
+0.12 0.25 0.38 rg 599.57 553.60 154.43 14.40 re f
+1.000 1.000 1.000 rg BT /F2 6.80 Tf 602.57 558.20 Td (Finance \(ROLE_FINANCE\)) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 539.20 119.33 14.40 re S
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 41.00 543.80 Td (GET /api/session, GET /api/clubs) Tj ET
+0.62 0.69 0.75 RG 0.35 w 157.33 539.20 119.33 14.40 re S
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 160.33 543.80 Td (Allowed) Tj ET
+0.62 0.69 0.75 RG 0.35 w 276.67 539.20 154.43 14.40 re S
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 279.67 543.80 Td (Allowed) Tj ET
+0.62 0.69 0.75 RG 0.35 w 431.10 539.20 168.47 14.40 re S
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 434.10 543.80 Td (Allowed) Tj ET
+0.62 0.69 0.75 RG 0.35 w 599.57 539.20 154.43 14.40 re S
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 602.57 543.80 Td (Allowed) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 524.80 119.33 14.40 re S
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 41.00 529.40 Td (GET /api/proposals) Tj ET
+0.62 0.69 0.75 RG 0.35 w 157.33 524.80 119.33 14.40 re S
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 160.33 529.40 Td (Allowed \(OTP hidden\)) Tj ET
+0.62 0.69 0.75 RG 0.35 w 276.67 524.80 154.43 14.40 re S
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 279.67 529.40 Td (Allowed \(OTP only for own\)) Tj ET
+0.62 0.69 0.75 RG 0.35 w 431.10 524.80 168.47 14.40 re S
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 434.10 529.40 Td (Allowed) Tj ET
+0.62 0.69 0.75 RG 0.35 w 599.57 524.80 154.43 14.40 re S
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 602.57 529.40 Td (Allowed) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 510.40 119.33 14.40 re S
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 41.00 515.00 Td (POST /api/register) Tj ET
+0.62 0.69 0.75 RG 0.35 w 157.33 510.40 119.33 14.40 re S
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 160.33 515.00 Td (Allowed \(PENDING\)) Tj ET
+0.62 0.69 0.75 RG 0.35 w 276.67 510.40 154.43 14.40 re S
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 279.67 515.00 Td (Allowed) Tj ET
+0.62 0.69 0.75 RG 0.35 w 431.10 510.40 168.47 14.40 re S
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 434.10 515.00 Td (Allowed) Tj ET
+0.62 0.69 0.75 RG 0.35 w 599.57 510.40 154.43 14.40 re S
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 602.57 515.00 Td (Allowed) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 496.00 119.33 14.40 re S
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 41.00 500.60 Td (POST /login, POST /api/staff-login) Tj ET
+0.62 0.69 0.75 RG 0.35 w 157.33 496.00 119.33 14.40 re S
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 160.33 500.60 Td (Allowed) Tj ET
+0.62 0.69 0.75 RG 0.35 w 276.67 496.00 154.43 14.40 re S
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 279.67 500.60 Td (Allowed) Tj ET
+0.62 0.69 0.75 RG 0.35 w 431.10 496.00 168.47 14.40 re S
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 434.10 500.60 Td (Allowed) Tj ET
+0.62 0.69 0.75 RG 0.35 w 599.57 496.00 154.43 14.40 re S
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 602.57 500.60 Td (Allowed) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 481.60 119.33 14.40 re S
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 41.00 486.20 Td (POST /api/proposals) Tj ET
+0.62 0.69 0.75 RG 0.35 w 157.33 481.60 119.33 14.40 re S
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 160.33 486.20 Td (Denied \(401\)) Tj ET
+0.62 0.69 0.75 RG 0.35 w 276.67 481.60 154.43 14.40 re S
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 279.67 486.20 Td (Allowed \(Club Officer only; 403 otherwise\)) Tj ET
+0.62 0.69 0.75 RG 0.35 w 431.10 481.60 168.47 14.40 re S
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 434.10 486.20 Td (Denied \(403\)) Tj ET
+0.62 0.69 0.75 RG 0.35 w 599.57 481.60 154.43 14.40 re S
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 602.57 486.20 Td (Denied \(403\)) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 467.20 119.33 14.40 re S
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 41.00 471.80 Td (POST /api/proposals/{id}/reconcile) Tj ET
+0.62 0.69 0.75 RG 0.35 w 157.33 467.20 119.33 14.40 re S
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 160.33 471.80 Td (Denied \(401\)) Tj ET
+0.62 0.69 0.75 RG 0.35 w 276.67 467.20 154.43 14.40 re S
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 279.67 471.80 Td (Allowed \(Submitter only; 403 otherwise\)) Tj ET
+0.62 0.69 0.75 RG 0.35 w 431.10 467.20 168.47 14.40 re S
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 434.10 471.80 Td (Denied \(403\)) Tj ET
+0.62 0.69 0.75 RG 0.35 w 599.57 467.20 154.43 14.40 re S
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 602.57 471.80 Td (Denied \(403\)) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 444.40 119.33 22.80 re S
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 41.00 457.40 Td (GET /api/dean/metrics,) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 41.00 449.00 Td (/api/dean/proposals) Tj ET
+0.62 0.69 0.75 RG 0.35 w 157.33 444.40 119.33 22.80 re S
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 160.33 457.40 Td (Denied \(401\)) Tj ET
+0.62 0.69 0.75 RG 0.35 w 276.67 444.40 154.43 22.80 re S
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 279.67 457.40 Td (Denied \(403\)) Tj ET
+0.62 0.69 0.75 RG 0.35 w 431.10 444.40 168.47 22.80 re S
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 434.10 457.40 Td (Allowed) Tj ET
+0.62 0.69 0.75 RG 0.35 w 599.57 444.40 154.43 22.80 re S
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 602.57 457.40 Td (Denied \(403\)) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 421.60 119.33 22.80 re S
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 41.00 434.60 Td (POST) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 41.00 426.20 Td (/api/dean/proposals/{id}/approve) Tj ET
+0.62 0.69 0.75 RG 0.35 w 157.33 421.60 119.33 22.80 re S
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 160.33 434.60 Td (Denied \(401\)) Tj ET
+0.62 0.69 0.75 RG 0.35 w 276.67 421.60 154.43 22.80 re S
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 279.67 434.60 Td (Denied \(403\)) Tj ET
+0.62 0.69 0.75 RG 0.35 w 431.10 421.60 168.47 22.80 re S
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 434.10 434.60 Td (Allowed) Tj ET
+0.62 0.69 0.75 RG 0.35 w 599.57 421.60 154.43 22.80 re S
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 602.57 434.60 Td (Denied \(403\)) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 398.80 119.33 22.80 re S
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 41.00 411.80 Td (POST) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 41.00 403.40 Td (/api/dean/proposals/{id}/reject) Tj ET
+0.62 0.69 0.75 RG 0.35 w 157.33 398.80 119.33 22.80 re S
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 160.33 411.80 Td (Denied \(401\)) Tj ET
+0.62 0.69 0.75 RG 0.35 w 276.67 398.80 154.43 22.80 re S
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 279.67 411.80 Td (Denied \(403\)) Tj ET
+0.62 0.69 0.75 RG 0.35 w 431.10 398.80 168.47 22.80 re S
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 434.10 411.80 Td (Allowed) Tj ET
+0.62 0.69 0.75 RG 0.35 w 599.57 398.80 154.43 22.80 re S
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 602.57 411.80 Td (Denied \(403\)) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 376.00 119.33 22.80 re S
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 41.00 389.00 Td (GET /api/dean/users,) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 41.00 380.60 Td (/users/{id}/approve\\) Tj ET
+0.62 0.69 0.75 RG 0.35 w 157.33 376.00 119.33 22.80 re S
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 160.33 389.00 Td (reject) Tj ET
+0.62 0.69 0.75 RG 0.35 w 276.67 376.00 154.43 22.80 re S
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 279.67 389.00 Td (Denied \(401\)) Tj ET
+0.62 0.69 0.75 RG 0.35 w 431.10 376.00 168.47 22.80 re S
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 434.10 389.00 Td (Denied \(403\)) Tj ET
+0.62 0.69 0.75 RG 0.35 w 599.57 376.00 154.43 22.80 re S
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 602.57 389.00 Td (Allowed) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 361.60 119.33 14.40 re S
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 41.00 366.20 Td (GET /api/finance/disbursements) Tj ET
+0.62 0.69 0.75 RG 0.35 w 157.33 361.60 119.33 14.40 re S
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 160.33 366.20 Td (Denied \(401\)) Tj ET
+0.62 0.69 0.75 RG 0.35 w 276.67 361.60 154.43 14.40 re S
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 279.67 366.20 Td (Denied \(403\)) Tj ET
+0.62 0.69 0.75 RG 0.35 w 431.10 361.60 168.47 14.40 re S
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 434.10 366.20 Td (Denied \(403\)) Tj ET
+0.62 0.69 0.75 RG 0.35 w 599.57 361.60 154.43 14.40 re S
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 602.57 366.20 Td (Allowed) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 338.80 119.33 22.80 re S
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 41.00 351.80 Td (POST) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 41.00 343.40 Td (/api/finance/disbursements/{id}/release) Tj ET
+0.62 0.69 0.75 RG 0.35 w 157.33 338.80 119.33 22.80 re S
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 160.33 351.80 Td (Denied \(401\)) Tj ET
+0.62 0.69 0.75 RG 0.35 w 276.67 338.80 154.43 22.80 re S
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 279.67 351.80 Td (Denied \(403\)) Tj ET
+0.62 0.69 0.75 RG 0.35 w 431.10 338.80 168.47 22.80 re S
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 434.10 351.80 Td (Denied \(403\)) Tj ET
+0.62 0.69 0.75 RG 0.35 w 599.57 338.80 154.43 22.80 re S
+0.120 0.160 0.200 rg BT /F1 6.80 Tf 602.57 351.80 Td (Allowed) Tj ET
+0.100 0.280 0.420 rg BT /F2 14.00 Tf 38.00 313.80 Td (6. Defect Severity and Status Definitions) Tj ET
+0.080 0.390 0.490 rg BT /F2 11.00 Tf 38.00 291.80 Td (6.1 Severity Levels) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 277.80 Td (* Critical \(P1\): Application crash, treasury overdraw / escrow corruption, double-booked venue, unauthorized fund disbursement without valid OTP, or authentication/RBAC) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 267.80 Td (  bypass.) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 255.80 Td (* High \(P2\): Core workflow failure without workaround \(login failure for approved user, proposal submission failing for valid officer, Flyway migration error, broken modal) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 245.80 Td (  action\).) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 233.80 Td (* Medium \(P3\): Validation glitch or UI defect with workaround \(missing word count refresh, dark-mode contrast mismatch on a secondary badge\).) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 221.80 Td (* Low \(P4\): Cosmetic alignment, minor text typo, non-blocking tooltip glitch.) Tj ET
+0.080 0.390 0.490 rg BT /F2 11.00 Tf 38.00 204.80 Td (6.2 Defect Lifecycle) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.70 Tf 38.00 190.10 Td (NEW -> ASSIGNED -> IN_PROGRESS -> RESOLVED -> VERIFIED -> CLOSED \(or REOPENED / REJECTED\).) Tj ET
+0.100 0.280 0.420 rg BT /F2 14.00 Tf 38.00 168.10 Td (7. Comprehensive Functional, Security, Validation & Boundary Test Cases) Tj ET
+0.080 0.390 0.490 rg BT /F2 11.00 Tf 38.00 146.10 Td (7.1 Authentication, Registration Approval & RBAC \(AUTH\)) Tj ET
+0.12 0.25 0.38 rg 38.00 128.30 57.28 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 41.00 132.90 Td (ID) Tj ET
+0.12 0.25 0.38 rg 95.28 128.30 128.88 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 98.28 132.90 Td (Feature / Scenario) Tj ET
+0.12 0.25 0.38 rg 224.16 128.30 179.00 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 227.16 132.90 Td (Test Data & Preconditions) Tj ET
+0.12 0.25 0.38 rg 403.16 128.30 71.60 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 406.16 132.90 Td (Test Steps) Tj ET
+0.12 0.25 0.38 rg 474.76 128.30 107.40 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 477.76 132.90 Td (Expected Result) Tj ET
+0.12 0.25 0.38 rg 582.16 128.30 57.28 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 585.16 132.90 Td (Priority) Tj ET
+0.12 0.25 0.38 rg 639.44 128.30 57.28 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 642.44 132.90 Td (Type) Tj ET
+0.12 0.25 0.38 rg 696.72 128.30 57.28 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 699.72 132.90 Td (Role) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 91.10 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 119.10 Td (AUTH-001) Tj ET
+0.62 0.69 0.75 RG 0.35 w 95.28 91.10 128.88 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 98.28 119.10 Td (Student Registration \(PENDING state\)) Tj ET
+0.62 0.69 0.75 RG 0.35 w 224.16 91.10 179.00 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 227.16 119.10 Td (username: "new_stu", password: "Pass12345", rollNumber:) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 227.16 111.30 Td ("2025CSB099") Tj ET
+0.62 0.69 0.75 RG 0.35 w 403.16 91.10 71.60 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 119.10 Td (1. Send POST) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 111.30 Td (/api/register with) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 103.50 Td (valid JSON + CSRF. 2.) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 95.70 Td (Inspect DB record.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 474.76 91.10 107.40 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 119.10 Td (HTTP 201 Created. Student saved) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 111.30 Td (with accountStatus="PENDING" and) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 103.50 Td (BCrypt-hashed password.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 582.16 91.10 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 585.16 119.10 Td (Critical) Tj ET
+0.62 0.69 0.75 RG 0.35 w 639.44 91.10 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 642.44 119.10 Td (Positive) Tj ET
+0.62 0.69 0.75 RG 0.35 w 696.72 91.10 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 699.72 119.10 Td (Guest) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 61.70 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 81.90 Td (AUTH-002) Tj ET
+0.62 0.69 0.75 RG 0.35 w 95.28 61.70 128.88 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 98.28 81.90 Td (Block Login Before Admin Approval) Tj ET
+0.62 0.69 0.75 RG 0.35 w 224.16 61.70 179.00 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 227.16 81.90 Td (Newly registered "new_stu" \(accountStatus="PENDING"\)) Tj ET
+0.62 0.69 0.75 RG 0.35 w 403.16 61.70 71.60 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 81.90 Td (1. Send POST /login) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 74.10 Td (with valid username) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 66.30 Td (and password.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 474.76 61.70 107.40 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 81.90 Td (HTTP 401 Unauthorized with) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 74.10 Td (message "Account is pending) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 66.30 Td (Admin/Dean approval...".) Tj ET
+0.62 0.69 0.75 RG 0.35 w 582.16 61.70 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 585.16 81.90 Td (Critical) Tj ET
+0.62 0.69 0.75 RG 0.35 w 639.44 61.70 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 642.44 81.90 Td (Security) Tj ET
+0.62 0.69 0.75 RG 0.35 w 696.72 61.70 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 699.72 81.90 Td (Guest) Tj ET
+0.42 0.48 0.53 rg BT /F1 7 Tf 710 17 Td (Page 3 of 9) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 792 612] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Length 20414 >>
+stream
+0.12 0.25 0.38 rg BT /F2 8 Tf 38 590 Td (CAMPUS CLUB GRANTS & BUDGET APPROVAL PORTAL) Tj ET
+0.75 0.80 0.84 RG 0.5 w 38 584 m 754 584 l S
+0.12 0.25 0.38 rg 38.00 554.20 57.28 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 41.00 558.80 Td (ID) Tj ET
+0.12 0.25 0.38 rg 95.28 554.20 128.88 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 98.28 558.80 Td (Feature / Scenario) Tj ET
+0.12 0.25 0.38 rg 224.16 554.20 179.00 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 227.16 558.80 Td (Test Data & Preconditions) Tj ET
+0.12 0.25 0.38 rg 403.16 554.20 71.60 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 406.16 558.80 Td (Test Steps) Tj ET
+0.12 0.25 0.38 rg 474.76 554.20 107.40 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 477.76 558.80 Td (Expected Result) Tj ET
+0.12 0.25 0.38 rg 582.16 554.20 57.28 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 585.16 558.80 Td (Priority) Tj ET
+0.12 0.25 0.38 rg 639.44 554.20 57.28 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 642.44 558.80 Td (Type) Tj ET
+0.12 0.25 0.38 rg 696.72 554.20 57.28 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 699.72 558.80 Td (Role) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 517.00 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 545.00 Td (AUTH-003) Tj ET
+0.62 0.69 0.75 RG 0.35 w 95.28 517.00 128.88 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 98.28 545.00 Td (Duplicate Username or Roll Rejection) Tj ET
+0.62 0.69 0.75 RG 0.35 w 224.16 517.00 179.00 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 227.16 545.00 Td (Existing "aareen" / "2025CSB001") Tj ET
+0.62 0.69 0.75 RG 0.35 w 403.16 517.00 71.60 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 545.00 Td (1. Send POST) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 537.20 Td (/api/register with) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 529.40 Td (duplicate username or) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 521.60 Td (roll number.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 474.76 517.00 107.40 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 545.00 Td (HTTP 409 Conflict. DB remains) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 537.20 Td (unchanged.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 582.16 517.00 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 585.16 545.00 Td (High) Tj ET
+0.62 0.69 0.75 RG 0.35 w 639.44 517.00 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 642.44 545.00 Td (Negative) Tj ET
+0.62 0.69 0.75 RG 0.35 w 696.72 517.00 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 699.72 545.00 Td (Guest) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 479.80 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 507.80 Td (AUTH-004) Tj ET
+0.62 0.69 0.75 RG 0.35 w 95.28 479.80 128.88 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 98.28 507.80 Td (Roll Number Regex Validation) Tj ET
+0.62 0.69 0.75 RG 0.35 w 224.16 479.80 179.00 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 227.16 507.80 Td (rollNumber: "INVALID_ROLL") Tj ET
+0.62 0.69 0.75 RG 0.35 w 403.16 479.80 71.60 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 507.80 Td (1. Send POST) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 500.00 Td (/api/register with) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 492.20 Td (malformed roll) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 484.40 Td (number.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 474.76 479.80 107.40 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 507.80 Td (HTTP 400 Bad Request.) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 500.00 Td (Registration rejected.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 582.16 479.80 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 585.16 507.80 Td (Medium) Tj ET
+0.62 0.69 0.75 RG 0.35 w 639.44 479.80 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 642.44 507.80 Td (Validation) Tj ET
+0.62 0.69 0.75 RG 0.35 w 696.72 479.80 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 699.72 507.80 Td (Guest) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 450.40 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 470.60 Td (AUTH-005) Tj ET
+0.62 0.69 0.75 RG 0.35 w 95.28 450.40 128.88 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 98.28 470.60 Td (Password Boundary \(< 8 chars & > 72) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 98.28 462.80 Td (bytes\)) Tj ET
+0.62 0.69 0.75 RG 0.35 w 224.16 450.40 179.00 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 227.16 470.60 Td (password: "short12" \(7 chars\)) Tj ET
+0.62 0.69 0.75 RG 0.35 w 403.16 450.40 71.60 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 470.60 Td (1. Send POST) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 462.80 Td (/api/register with) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 455.00 Td (7-char password.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 474.76 450.40 107.40 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 470.60 Td (HTTP 400 Bad Request.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 582.16 450.40 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 585.16 470.60 Td (High) Tj ET
+0.62 0.69 0.75 RG 0.35 w 639.44 450.40 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 642.44 470.60 Td (Boundary) Tj ET
+0.62 0.69 0.75 RG 0.35 w 696.72 450.40 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 699.72 470.60 Td (Guest) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 405.40 57.28 45.00 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 441.20 Td (AUTH-006) Tj ET
+0.62 0.69 0.75 RG 0.35 w 95.28 405.40 128.88 45.00 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 98.28 441.20 Td (Approved Student Login) Tj ET
+0.62 0.69 0.75 RG 0.35 w 224.16 405.40 179.00 45.00 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 227.16 441.20 Td ("aareen" \(accountStatus="APPROVED"\)) Tj ET
+0.62 0.69 0.75 RG 0.35 w 403.16 405.40 71.60 45.00 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 441.20 Td (1. Send POST /login) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 433.40 Td (with valid) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 425.60 Td (credentials + CSRF.) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 417.80 Td (2. Call GET) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 410.00 Td (/api/session.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 474.76 405.40 107.40 45.00 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 441.20 Td (HTTP 204 No Content on login; GET) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 433.40 Td (/api/session returns) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 425.60 Td (role="STUDENT" and club offices.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 582.16 405.40 57.28 45.00 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 585.16 441.20 Td (Critical) Tj ET
+0.62 0.69 0.75 RG 0.35 w 639.44 405.40 57.28 45.00 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 642.44 441.20 Td (Positive) Tj ET
+0.62 0.69 0.75 RG 0.35 w 696.72 405.40 57.28 45.00 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 699.72 441.20 Td (Student) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 376.00 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 396.20 Td (AUTH-007) Tj ET
+0.62 0.69 0.75 RG 0.35 w 95.28 376.00 128.88 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 98.28 396.20 Td (Staff Login \(Dean & Finance\)) Tj ET
+0.62 0.69 0.75 RG 0.35 w 224.16 376.00 179.00 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 227.16 396.20 Td (staffId: "dean", passcode: "admin123", role: "DEAN") Tj ET
+0.62 0.69 0.75 RG 0.35 w 403.16 376.00 71.60 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 396.20 Td (1. Send POST) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 388.40 Td (/api/staff-login with) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 380.60 Td (valid staff payload.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 474.76 376.00 107.40 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 396.20 Td (HTTP 200 OK returning role="DEAN") Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 388.40 Td (and fullName. Session) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 380.60 Td (established.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 582.16 376.00 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 585.16 396.20 Td (Critical) Tj ET
+0.62 0.69 0.75 RG 0.35 w 639.44 376.00 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 642.44 396.20 Td (Positive) Tj ET
+0.62 0.69 0.75 RG 0.35 w 696.72 376.00 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 699.72 396.20 Td (Dean / Finance) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 346.60 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 366.80 Td (AUTH-008) Tj ET
+0.62 0.69 0.75 RG 0.35 w 95.28 346.60 128.88 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 98.28 366.80 Td (Staff Role Mismatch Blocked) Tj ET
+0.62 0.69 0.75 RG 0.35 w 224.16 346.60 179.00 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 227.16 366.80 Td (staffId: "dean", passcode: "admin123", role: "FINANCE") Tj ET
+0.62 0.69 0.75 RG 0.35 w 403.16 346.60 71.60 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 366.80 Td (1. Attempt Dean login) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 359.00 Td (while requesting) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 351.20 Td (role="FINANCE".) Tj ET
+0.62 0.69 0.75 RG 0.35 w 474.76 346.60 107.40 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 366.80 Td (HTTP 403 Forbidden \("Staff) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 359.00 Td (account role mismatch"\).) Tj ET
+0.62 0.69 0.75 RG 0.35 w 582.16 346.60 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 585.16 366.80 Td (High) Tj ET
+0.62 0.69 0.75 RG 0.35 w 639.44 346.60 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 642.44 366.80 Td (Security) Tj ET
+0.62 0.69 0.75 RG 0.35 w 696.72 346.60 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 699.72 366.80 Td (Guest) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 317.20 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 337.40 Td (AUTH-009) Tj ET
+0.62 0.69 0.75 RG 0.35 w 95.28 317.20 128.88 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 98.28 337.40 Td (CSRF Token Enforcement) Tj ET
+0.62 0.69 0.75 RG 0.35 w 224.16 317.20 179.00 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 227.16 337.40 Td (Missing X-CSRF-TOKEN header) Tj ET
+0.62 0.69 0.75 RG 0.35 w 403.16 317.20 71.60 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 337.40 Td (1. Send POST) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 329.60 Td (/api/proposals) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 321.80 Td (without CSRF header.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 474.76 317.20 107.40 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 337.40 Td (HTTP 403 Forbidden. Request) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 329.60 Td (rejected.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 582.16 317.20 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 585.16 337.40 Td (Critical) Tj ET
+0.62 0.69 0.75 RG 0.35 w 639.44 317.20 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 642.44 337.40 Td (Security) Tj ET
+0.62 0.69 0.75 RG 0.35 w 696.72 317.20 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 699.72 337.40 Td (Student) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 287.80 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 308.00 Td (AUTH-010) Tj ET
+0.62 0.69 0.75 RG 0.35 w 95.28 287.80 128.88 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 98.28 308.00 Td (Rate Limiter Enforcement) Tj ET
+0.62 0.69 0.75 RG 0.35 w 224.16 287.80 179.00 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 227.16 308.00 Td (11 consecutive POST /login requests within 60s) Tj ET
+0.62 0.69 0.75 RG 0.35 w 403.16 287.80 71.60 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 308.00 Td (1. Send 11 POST) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 300.20 Td (/login requests from) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 292.40 Td (same IP.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 474.76 287.80 107.40 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 308.00 Td (Requests 1-10 processed; request) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 300.20 Td (11 returns HTTP 429 Too Many) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 292.40 Td (Requests with Retry-After.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 582.16 287.80 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 585.16 308.00 Td (High) Tj ET
+0.62 0.69 0.75 RG 0.35 w 639.44 287.80 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 642.44 308.00 Td (Security) Tj ET
+0.62 0.69 0.75 RG 0.35 w 696.72 287.80 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 699.72 308.00 Td (Guest) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 242.80 57.28 45.00 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 278.60 Td (AUTH-011) Tj ET
+0.62 0.69 0.75 RG 0.35 w 95.28 242.80 128.88 45.00 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 98.28 278.60 Td (RBAC Endpoint Protection) Tj ET
+0.62 0.69 0.75 RG 0.35 w 224.16 242.80 179.00 45.00 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 227.16 278.60 Td (Student session calling /api/dean/metrics or) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 227.16 270.80 Td (/api/finance/disbursements) Tj ET
+0.62 0.69 0.75 RG 0.35 w 403.16 242.80 71.60 45.00 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 278.60 Td (1. Send GET) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 270.80 Td (/api/dean/metrics as) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 263.00 Td (Student. 2. Send GET) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 255.20 Td (/api/finance/disbursements) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 247.40 Td (as Dean.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 474.76 242.80 107.40 45.00 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 278.60 Td (HTTP 403 Forbidden on both) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 270.80 Td (cross-role requests.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 582.16 242.80 57.28 45.00 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 585.16 278.60 Td (Critical) Tj ET
+0.62 0.69 0.75 RG 0.35 w 639.44 242.80 57.28 45.00 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 642.44 278.60 Td (Security) Tj ET
+0.62 0.69 0.75 RG 0.35 w 696.72 242.80 57.28 45.00 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 699.72 278.60 Td (Student / Dean) Tj ET
+0.080 0.390 0.490 rg BT /F2 11.00 Tf 38.00 220.80 Td (7.2 Admin / Dean User Management \(USER\)) Tj ET
+0.12 0.25 0.38 rg 38.00 203.00 57.28 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 41.00 207.60 Td (ID) Tj ET
+0.12 0.25 0.38 rg 95.28 203.00 128.88 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 98.28 207.60 Td (Feature / Scenario) Tj ET
+0.12 0.25 0.38 rg 224.16 203.00 179.00 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 227.16 207.60 Td (Test Data & Preconditions) Tj ET
+0.12 0.25 0.38 rg 403.16 203.00 71.60 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 406.16 207.60 Td (Test Steps) Tj ET
+0.12 0.25 0.38 rg 474.76 203.00 107.40 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 477.76 207.60 Td (Expected Result) Tj ET
+0.12 0.25 0.38 rg 582.16 203.00 57.28 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 585.16 207.60 Td (Priority) Tj ET
+0.12 0.25 0.38 rg 639.44 203.00 57.28 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 642.44 207.60 Td (Type) Tj ET
+0.12 0.25 0.38 rg 696.72 203.00 57.28 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 699.72 207.60 Td (Role) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 181.40 57.28 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 193.80 Td (USER-001) Tj ET
+0.62 0.69 0.75 RG 0.35 w 95.28 181.40 128.88 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 98.28 193.80 Td (List Registered Users) Tj ET
+0.62 0.69 0.75 RG 0.35 w 224.16 181.40 179.00 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 227.16 193.80 Td (Dean authenticated; pending & approved students exist) Tj ET
+0.62 0.69 0.75 RG 0.35 w 403.16 181.40 71.60 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 193.80 Td (1. Send GET) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 186.00 Td (/api/dean/users.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 474.76 181.40 107.40 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 193.80 Td (HTTP 200 OK returning all student) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 186.00 Td (accounts ordered by id DESC.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 582.16 181.40 57.28 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 585.16 193.80 Td (High) Tj ET
+0.62 0.69 0.75 RG 0.35 w 639.44 181.40 57.28 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 642.44 193.80 Td (Positive) Tj ET
+0.62 0.69 0.75 RG 0.35 w 696.72 181.40 57.28 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 699.72 193.80 Td (Dean) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 144.20 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 172.20 Td (USER-002) Tj ET
+0.62 0.69 0.75 RG 0.35 w 95.28 144.20 128.88 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 98.28 172.20 Td (Approve Pending User) Tj ET
+0.62 0.69 0.75 RG 0.35 w 224.16 144.20 179.00 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 227.16 172.20 Td (Pending user ID X; Dean "dean" logged in) Tj ET
+0.62 0.69 0.75 RG 0.35 w 403.16 144.20 71.60 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 172.20 Td (1. Send POST) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 164.40 Td (/api/dean/users/{X}/approve.) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 156.60 Td (2. Attempt POST) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 148.80 Td (/login as user X.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 474.76 144.20 107.40 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 172.20 Td (HTTP 200 OK;) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 164.40 Td (accountStatus="APPROVED",) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 156.60 Td (approvedByStaffId="dean". User X) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 148.80 Td (can now log in \(204\).) Tj ET
+0.62 0.69 0.75 RG 0.35 w 582.16 144.20 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 585.16 172.20 Td (Critical) Tj ET
+0.62 0.69 0.75 RG 0.35 w 639.44 144.20 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 642.44 172.20 Td (Positive) Tj ET
+0.62 0.69 0.75 RG 0.35 w 696.72 144.20 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 699.72 172.20 Td (Dean) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 107.00 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 135.00 Td (USER-003) Tj ET
+0.62 0.69 0.75 RG 0.35 w 95.28 107.00 128.88 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 98.28 135.00 Td (Reject Pending User) Tj ET
+0.62 0.69 0.75 RG 0.35 w 224.16 107.00 179.00 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 227.16 135.00 Td (Pending user ID Y; Dean logged in) Tj ET
+0.62 0.69 0.75 RG 0.35 w 403.16 107.00 71.60 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 135.00 Td (1. Send POST) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 127.20 Td (/api/dean/users/{Y}/reject.) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 119.40 Td (2. Attempt POST) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 111.60 Td (/login as user Y.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 474.76 107.00 107.40 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 135.00 Td (HTTP 200 OK;) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 127.20 Td (accountStatus="REJECTED". User Y) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 119.40 Td (remains blocked \(401\).) Tj ET
+0.62 0.69 0.75 RG 0.35 w 582.16 107.00 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 585.16 135.00 Td (High) Tj ET
+0.62 0.69 0.75 RG 0.35 w 639.44 107.00 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 642.44 135.00 Td (Positive) Tj ET
+0.62 0.69 0.75 RG 0.35 w 696.72 107.00 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 699.72 135.00 Td (Dean) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 85.40 57.28 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 97.80 Td (USER-004) Tj ET
+0.62 0.69 0.75 RG 0.35 w 95.28 85.40 128.88 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 98.28 97.80 Td (Non-Existent User Approval) Tj ET
+0.62 0.69 0.75 RG 0.35 w 224.16 85.40 179.00 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 227.16 97.80 Td (id: 99999) Tj ET
+0.62 0.69 0.75 RG 0.35 w 403.16 85.40 71.60 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 97.80 Td (1. Send POST) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 90.00 Td (/api/dean/users/99999/approve.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 474.76 85.40 107.40 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 97.80 Td (HTTP 404 Not Found.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 582.16 85.40 57.28 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 585.16 97.80 Td (Medium) Tj ET
+0.62 0.69 0.75 RG 0.35 w 639.44 85.40 57.28 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 642.44 97.80 Td (Negative) Tj ET
+0.62 0.69 0.75 RG 0.35 w 696.72 85.40 57.28 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 699.72 97.80 Td (Dean) Tj ET
+0.080 0.390 0.490 rg BT /F2 11.00 Tf 38.00 63.40 Td (7.3 Club Proposals & Anti-Exploit Locks \(PROP\)) Tj ET
+0.42 0.48 0.53 rg BT /F1 7 Tf 710 17 Td (Page 4 of 9) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 792 612] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 11 0 R >>
+endobj
+13 0 obj
+<< /Length 20527 >>
+stream
+0.12 0.25 0.38 rg BT /F2 8 Tf 38 590 Td (CAMPUS CLUB GRANTS & BUDGET APPROVAL PORTAL) Tj ET
+0.75 0.80 0.84 RG 0.5 w 38 584 m 754 584 l S
+0.12 0.25 0.38 rg 38.00 554.20 57.28 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 41.00 558.80 Td (ID) Tj ET
+0.12 0.25 0.38 rg 95.28 554.20 128.88 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 98.28 558.80 Td (Feature / Scenario) Tj ET
+0.12 0.25 0.38 rg 224.16 554.20 179.00 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 227.16 558.80 Td (Test Data & Preconditions) Tj ET
+0.12 0.25 0.38 rg 403.16 554.20 71.60 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 406.16 558.80 Td (Test Steps) Tj ET
+0.12 0.25 0.38 rg 474.76 554.20 107.40 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 477.76 558.80 Td (Expected Result) Tj ET
+0.12 0.25 0.38 rg 582.16 554.20 57.28 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 585.16 558.80 Td (Priority) Tj ET
+0.12 0.25 0.38 rg 639.44 554.20 57.28 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 642.44 558.80 Td (Type) Tj ET
+0.12 0.25 0.38 rg 696.72 554.20 57.28 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 699.72 558.80 Td (Role) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 524.80 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 545.00 Td (PROP-001) Tj ET
+0.62 0.69 0.75 RG 0.35 w 95.28 524.80 128.88 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 98.28 545.00 Td (Submit Valid Proposal) Tj ET
+0.62 0.69 0.75 RG 0.35 w 224.16 524.80 179.00 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 227.16 545.00 Td ("aareen" \(ACM President\), unique venue/date, 2 valid) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 227.16 537.20 Td (line items) Tj ET
+0.62 0.69 0.75 RG 0.35 w 403.16 524.80 71.60 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 545.00 Td (1. Send POST) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 537.20 Td (/api/proposals with) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 529.40 Td (valid payload.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 474.76 524.80 107.40 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 545.00 Td (HTTP 201 Created. requestedAmount) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 537.20 Td (equals sum of line items;) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 529.40 Td (status="SUBMITTED".) Tj ET
+0.62 0.69 0.75 RG 0.35 w 582.16 524.80 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 585.16 545.00 Td (Critical) Tj ET
+0.62 0.69 0.75 RG 0.35 w 639.44 524.80 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 642.44 545.00 Td (Positive) Tj ET
+0.62 0.69 0.75 RG 0.35 w 696.72 524.80 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 699.72 545.00 Td (Student) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 495.40 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 515.60 Td (PROP-002) Tj ET
+0.62 0.69 0.75 RG 0.35 w 95.28 495.40 128.88 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 98.28 515.60 Td (Non-Officer Submission Blocked) Tj ET
+0.62 0.69 0.75 RG 0.35 w 224.16 495.40 179.00 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 227.16 515.60 Td (Student without PRESIDENT/TREASURER office for target) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 227.16 507.80 Td (club) Tj ET
+0.62 0.69 0.75 RG 0.35 w 403.16 495.40 71.60 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 515.60 Td (1. Non-officer sends) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 507.80 Td (POST /api/proposals) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 500.00 Td (for ACM.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 474.76 495.40 107.40 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 515.60 Td (HTTP 403 Forbidden. Proposal) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 507.80 Td (rejected.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 582.16 495.40 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 585.16 515.60 Td (Critical) Tj ET
+0.62 0.69 0.75 RG 0.35 w 639.44 495.40 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 642.44 515.60 Td (Security) Tj ET
+0.62 0.69 0.75 RG 0.35 w 696.72 495.40 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 699.72 515.60 Td (Student) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 458.20 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 486.20 Td (PROP-003) Tj ET
+0.62 0.69 0.75 RG 0.35 w 95.28 458.20 128.88 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 98.28 486.20 Td (Venue & Date Collision Lock) Tj ET
+0.62 0.69 0.75 RG 0.35 w 224.16 458.20 179.00 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 227.16 486.20 Td (Existing proposal at "Auditorium Hall B" on D+25) Tj ET
+0.62 0.69 0.75 RG 0.35 w 403.16 458.20 71.60 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 486.20 Td (1. Submit second) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 478.40 Td (proposal for) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 470.60 Td ("Auditorium Hall B") Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 462.80 Td (on D+25.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 474.76 458.20 107.40 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 486.20 Td (HTTP 409 Conflict \(Venue) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 478.40 Td (collision\).) Tj ET
+0.62 0.69 0.75 RG 0.35 w 582.16 458.20 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 585.16 486.20 Td (Critical) Tj ET
+0.62 0.69 0.75 RG 0.35 w 639.44 458.20 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 642.44 486.20 Td (Boundary) Tj ET
+0.62 0.69 0.75 RG 0.35 w 696.72 458.20 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 699.72 486.20 Td (Student) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 421.00 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 449.00 Td (PROP-004) Tj ET
+0.62 0.69 0.75 RG 0.35 w 95.28 421.00 128.88 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 98.28 449.00 Td (14-Day Delinquency Lock) Tj ET
+0.62 0.69 0.75 RG 0.35 w 224.16 421.00 179.00 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 227.16 449.00 Td (Club has a DISBURSED proposal with disbursedAt > 14 days) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 227.16 441.20 Td (ago) Tj ET
+0.62 0.69 0.75 RG 0.35 w 403.16 421.00 71.60 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 449.00 Td (1. Officer of) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 441.20 Td (delinquent club) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 433.40 Td (submits a new) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 425.60 Td (proposal.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 474.76 421.00 107.40 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 449.00 Td (HTTP 409 Conflict \(Delinquency) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 441.20 Td (lock\).) Tj ET
+0.62 0.69 0.75 RG 0.35 w 582.16 421.00 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 585.16 449.00 Td (High) Tj ET
+0.62 0.69 0.75 RG 0.35 w 639.44 421.00 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 642.44 449.00 Td (Security) Tj ET
+0.62 0.69 0.75 RG 0.35 w 696.72 421.00 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 699.72 449.00 Td (Student) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 383.80 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 411.80 Td (PROP-005) Tj ET
+0.62 0.69 0.75 RG 0.35 w 95.28 383.80 128.88 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 98.28 411.80 Td (Empty / Invalid Budget Items) Tj ET
+0.62 0.69 0.75 RG 0.35 w 224.16 383.80 179.00 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 227.16 411.80 Td (items: [] or amount <= 0) Tj ET
+0.62 0.69 0.75 RG 0.35 w 403.16 383.80 71.60 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 411.80 Td (1. Send POST) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 404.00 Td (/api/proposals with) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 396.20 Td (empty items or zero) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 388.40 Td (amount.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 474.76 383.80 107.40 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 411.80 Td (HTTP 400 Bad Request.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 582.16 383.80 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 585.16 411.80 Td (High) Tj ET
+0.62 0.69 0.75 RG 0.35 w 639.44 383.80 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 642.44 411.80 Td (Validation) Tj ET
+0.62 0.69 0.75 RG 0.35 w 696.72 383.80 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 699.72 411.80 Td (Student) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 346.60 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 374.60 Td (PROP-006) Tj ET
+0.62 0.69 0.75 RG 0.35 w 95.28 346.60 128.88 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 98.28 374.60 Td (Handover OTP Privacy Masking) Tj ET
+0.62 0.69 0.75 RG 0.35 w 224.16 346.60 179.00 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 227.16 374.60 Td (Approved proposal with handoverOtp: "719402") Tj ET
+0.62 0.69 0.75 RG 0.35 w 403.16 346.60 71.60 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 374.60 Td (1. Call GET) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 366.80 Td (/api/proposals as) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 359.00 Td (anonymous guest or) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 351.20 Td (another student.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 474.76 346.60 107.40 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 374.60 Td (HTTP 200 OK; handoverOtp is null) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 366.80 Td (for non-submitters and guests.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 582.16 346.60 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 585.16 374.60 Td (Critical) Tj ET
+0.62 0.69 0.75 RG 0.35 w 639.44 346.60 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 642.44 374.60 Td (Security) Tj ET
+0.62 0.69 0.75 RG 0.35 w 696.72 346.60 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 699.72 374.60 Td (Guest / Student) Tj ET
+0.080 0.390 0.490 rg BT /F2 11.00 Tf 38.00 324.60 Td (7.4 Dean Adjudication, Escrow & Digital Signatures \(DEAN\)) Tj ET
+0.12 0.25 0.38 rg 38.00 306.80 57.28 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 41.00 311.40 Td (ID) Tj ET
+0.12 0.25 0.38 rg 95.28 306.80 128.88 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 98.28 311.40 Td (Feature / Scenario) Tj ET
+0.12 0.25 0.38 rg 224.16 306.80 179.00 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 227.16 311.40 Td (Test Data & Preconditions) Tj ET
+0.12 0.25 0.38 rg 403.16 306.80 71.60 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 406.16 311.40 Td (Test Steps) Tj ET
+0.12 0.25 0.38 rg 474.76 306.80 107.40 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 477.76 311.40 Td (Expected Result) Tj ET
+0.12 0.25 0.38 rg 582.16 306.80 57.28 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 585.16 311.40 Td (Priority) Tj ET
+0.12 0.25 0.38 rg 639.44 306.80 57.28 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 642.44 311.40 Td (Type) Tj ET
+0.12 0.25 0.38 rg 696.72 306.80 57.28 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 699.72 311.40 Td (Role) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 261.80 57.28 45.00 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 297.60 Td (DEAN-001) Tj ET
+0.62 0.69 0.75 RG 0.35 w 95.28 261.80 128.88 45.00 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 98.28 297.60 Td (Approve Grant & Lock Escrow) Tj ET
+0.62 0.69 0.75 RG 0.35 w 224.16 261.80 179.00 45.00 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 227.16 297.60 Td (Submitted proposal \(INR 22,000\), available pool INR) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 227.16 289.80 Td (9,50,000) Tj ET
+0.62 0.69 0.75 RG 0.35 w 403.16 261.80 71.60 45.00 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 297.60 Td (1. Dean sends POST) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 289.80 Td (/api/dean/proposals/{id}/approve) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 282.00 Td (with approvedAmount:) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 274.20 Td (20000, priority:) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 266.40 Td ("HIGH".) Tj ET
+0.62 0.69 0.75 RG 0.35 w 474.76 261.80 107.40 45.00 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 297.60 Td (HTTP 200 OK. status="APPROVED",) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 289.80 Td (6-digit handoverOtp generated,) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 282.00 Td (committedBudget increases by) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 274.20 Td (20000, approvedByStaffId="dean".) Tj ET
+0.62 0.69 0.75 RG 0.35 w 582.16 261.80 57.28 45.00 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 585.16 297.60 Td (Critical) Tj ET
+0.62 0.69 0.75 RG 0.35 w 639.44 261.80 57.28 45.00 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 642.44 297.60 Td (Positive) Tj ET
+0.62 0.69 0.75 RG 0.35 w 696.72 261.80 57.28 45.00 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 699.72 297.60 Td (Dean) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 232.40 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 252.60 Td (DEAN-002) Tj ET
+0.62 0.69 0.75 RG 0.35 w 95.28 232.40 128.88 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 98.28 252.60 Td (Re-Adjust Approved Grant \(Delta\)) Tj ET
+0.62 0.69 0.75 RG 0.35 w 224.16 232.40 179.00 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 227.16 252.60 Td (Already APPROVED proposal \(INR 20,000\)) Tj ET
+0.62 0.69 0.75 RG 0.35 w 403.16 232.40 71.60 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 252.60 Td (1. Dean re-approves) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 244.80 Td (with approvedAmount:) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 237.00 Td (15000.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 474.76 232.40 107.40 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 252.60 Td (HTTP 200 OK. committedBudget) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 244.80 Td (decreases by 5000 \(no) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 237.00 Td (double-counting\).) Tj ET
+0.62 0.69 0.75 RG 0.35 w 582.16 232.40 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 585.16 252.60 Td (Critical) Tj ET
+0.62 0.69 0.75 RG 0.35 w 639.44 232.40 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 642.44 252.60 Td (Boundary) Tj ET
+0.62 0.69 0.75 RG 0.35 w 696.72 232.40 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 699.72 252.60 Td (Dean) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 203.00 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 223.20 Td (DEAN-003) Tj ET
+0.62 0.69 0.75 RG 0.35 w 95.28 203.00 128.88 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 98.28 223.20 Td (Treasury Cap Overdraw Guard) Tj ET
+0.62 0.69 0.75 RG 0.35 w 224.16 203.00 179.00 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 227.16 223.20 Td (approvedAmount exceeds availableBudget) Tj ET
+0.62 0.69 0.75 RG 0.35 w 403.16 203.00 71.60 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 223.20 Td (1. Dean sends) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 215.40 Td (approval for INR) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 207.60 Td (20,00,000.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 474.76 203.00 107.40 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 223.20 Td (HTTP 409 Conflict \(Treasury Cap) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 215.40 Td (Exceeded\).) Tj ET
+0.62 0.69 0.75 RG 0.35 w 582.16 203.00 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 585.16 223.20 Td (Critical) Tj ET
+0.62 0.69 0.75 RG 0.35 w 639.44 203.00 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 642.44 223.20 Td (Boundary) Tj ET
+0.62 0.69 0.75 RG 0.35 w 696.72 203.00 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 699.72 223.20 Td (Dean) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 165.80 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 193.80 Td (DEAN-004) Tj ET
+0.62 0.69 0.75 RG 0.35 w 95.28 165.80 128.88 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 98.28 193.80 Td (Attach Valid PNG Signature) Tj ET
+0.62 0.69 0.75 RG 0.35 w 224.16 165.80 179.00 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 227.16 193.80 Td (signature: "data:image/png;base64,..." \(< 100KB\)) Tj ET
+0.62 0.69 0.75 RG 0.35 w 403.16 165.80 71.60 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 193.80 Td (1. Dean approves) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 186.00 Td (proposal with canvas) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 178.20 Td (PNG Data URL. 2.) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 170.40 Td (Fetch proposal.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 474.76 165.80 107.40 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 193.80 Td (deanSignature persisted and) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 186.00 Td (returned in ProposalView.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 582.16 165.80 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 585.16 193.80 Td (High) Tj ET
+0.62 0.69 0.75 RG 0.35 w 639.44 165.80 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 642.44 193.80 Td (Positive) Tj ET
+0.62 0.69 0.75 RG 0.35 w 696.72 165.80 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 699.72 193.80 Td (Dean) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 136.40 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 156.60 Td (DEAN-005) Tj ET
+0.62 0.69 0.75 RG 0.35 w 95.28 136.40 128.88 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 98.28 156.60 Td (Reject Invalid / Oversized Signature) Tj ET
+0.62 0.69 0.75 RG 0.35 w 224.16 136.40 179.00 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 227.16 156.60 Td (signature: "data:image/svg+xml..." or > 100,000 chars) Tj ET
+0.62 0.69 0.75 RG 0.35 w 403.16 136.40 71.60 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 156.60 Td (1. Send approval with) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 148.80 Td (non-PNG or >100KB) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 141.00 Td (signature string.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 474.76 136.40 107.40 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 156.60 Td (HTTP 400 Bad Request \(Signature) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 148.80 Td (must be a valid PNG image under) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 141.00 Td (100KB\).) Tj ET
+0.62 0.69 0.75 RG 0.35 w 582.16 136.40 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 585.16 156.60 Td (High) Tj ET
+0.62 0.69 0.75 RG 0.35 w 639.44 136.40 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 642.44 156.60 Td (Security) Tj ET
+0.62 0.69 0.75 RG 0.35 w 696.72 136.40 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 699.72 156.60 Td (Dean) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 107.00 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 127.20 Td (DEAN-006) Tj ET
+0.62 0.69 0.75 RG 0.35 w 95.28 107.00 128.88 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 98.28 127.20 Td (Reject Approved Proposal Releases Escrow) Tj ET
+0.62 0.69 0.75 RG 0.35 w 224.16 107.00 179.00 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 227.16 127.20 Td (Proposal APPROVED with INR 50,000 committed) Tj ET
+0.62 0.69 0.75 RG 0.35 w 403.16 107.00 71.60 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 127.20 Td (1. Dean sends POST) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 119.40 Td (/api/dean/proposals/{id}/reject) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 111.60 Td (with reason.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 474.76 107.00 107.40 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 127.20 Td (HTTP 200 OK. status="REJECTED",) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 119.40 Td (handoverOtp=null, committedBudget) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 111.60 Td (reduced by 50,000.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 582.16 107.00 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 585.16 127.20 Td (High) Tj ET
+0.62 0.69 0.75 RG 0.35 w 639.44 107.00 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 642.44 127.20 Td (Positive) Tj ET
+0.62 0.69 0.75 RG 0.35 w 696.72 107.00 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 699.72 127.20 Td (Dean) Tj ET
+0.080 0.390 0.490 rg BT /F2 11.00 Tf 38.00 85.00 Td (7.5 Finance Disbursement & Reconciliation \(FIN\)) Tj ET
+0.12 0.25 0.38 rg 38.00 67.20 57.28 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 41.00 71.80 Td (ID) Tj ET
+0.12 0.25 0.38 rg 95.28 67.20 128.88 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 98.28 71.80 Td (Feature / Scenario) Tj ET
+0.12 0.25 0.38 rg 224.16 67.20 179.00 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 227.16 71.80 Td (Test Data & Preconditions) Tj ET
+0.12 0.25 0.38 rg 403.16 67.20 71.60 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 406.16 71.80 Td (Test Steps) Tj ET
+0.12 0.25 0.38 rg 474.76 67.20 107.40 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 477.76 71.80 Td (Expected Result) Tj ET
+0.12 0.25 0.38 rg 582.16 67.20 57.28 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 585.16 71.80 Td (Priority) Tj ET
+0.12 0.25 0.38 rg 639.44 67.20 57.28 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 642.44 71.80 Td (Type) Tj ET
+0.12 0.25 0.38 rg 696.72 67.20 57.28 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 699.72 71.80 Td (Role) Tj ET
+0.42 0.48 0.53 rg BT /F1 7 Tf 710 17 Td (Page 5 of 9) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 792 612] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 13 0 R >>
+endobj
+15 0 obj
+<< /Length 19737 >>
+stream
+0.12 0.25 0.38 rg BT /F2 8 Tf 38 590 Td (CAMPUS CLUB GRANTS & BUDGET APPROVAL PORTAL) Tj ET
+0.75 0.80 0.84 RG 0.5 w 38 584 m 754 584 l S
+0.12 0.25 0.38 rg 38.00 554.20 57.28 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 41.00 558.80 Td (ID) Tj ET
+0.12 0.25 0.38 rg 95.28 554.20 128.88 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 98.28 558.80 Td (Feature / Scenario) Tj ET
+0.12 0.25 0.38 rg 224.16 554.20 179.00 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 227.16 558.80 Td (Test Data & Preconditions) Tj ET
+0.12 0.25 0.38 rg 403.16 554.20 71.60 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 406.16 558.80 Td (Test Steps) Tj ET
+0.12 0.25 0.38 rg 474.76 554.20 107.40 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 477.76 558.80 Td (Expected Result) Tj ET
+0.12 0.25 0.38 rg 582.16 554.20 57.28 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 585.16 558.80 Td (Priority) Tj ET
+0.12 0.25 0.38 rg 639.44 554.20 57.28 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 642.44 558.80 Td (Type) Tj ET
+0.12 0.25 0.38 rg 696.72 554.20 57.28 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 699.72 558.80 Td (Role) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 524.80 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 545.00 Td (FIN-001) Tj ET
+0.62 0.69 0.75 RG 0.35 w 95.28 524.80 128.88 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 98.28 545.00 Td (Disburse Funds with Valid OTP & Roll) Tj ET
+0.62 0.69 0.75 RG 0.35 w 224.16 524.80 179.00 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 227.16 545.00 Td (APPROVED proposal, handoverOtp: "719402", verifiedRoll:) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 227.16 537.20 Td ("2025CSB001") Tj ET
+0.62 0.69 0.75 RG 0.35 w 403.16 524.80 71.60 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 545.00 Td (1. Finance sends POST) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 537.20 Td (/api/finance/disbursements/{id}/release.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 474.76 524.80 107.40 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 545.00 Td (HTTP 200 OK. status="DISBURSED",) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 537.20 Td (committedBudget moves to) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 529.40 Td (disbursedBudget, disbursedAt set.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 582.16 524.80 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 585.16 545.00 Td (Critical) Tj ET
+0.62 0.69 0.75 RG 0.35 w 639.44 524.80 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 642.44 545.00 Td (Positive) Tj ET
+0.62 0.69 0.75 RG 0.35 w 696.72 524.80 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 699.72 545.00 Td (Finance) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 495.40 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 515.60 Td (FIN-002) Tj ET
+0.62 0.69 0.75 RG 0.35 w 95.28 495.40 128.88 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 98.28 515.60 Td (Reject Disbursement on Wrong OTP) Tj ET
+0.62 0.69 0.75 RG 0.35 w 224.16 495.40 179.00 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 227.16 515.60 Td (handoverOtp: "000000") Tj ET
+0.62 0.69 0.75 RG 0.35 w 403.16 495.40 71.60 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 515.60 Td (1. Finance sends) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 507.80 Td (release request with) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 500.00 Td (wrong OTP.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 474.76 495.40 107.40 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 515.60 Td (HTTP 401 Unauthorized \(or) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 507.80 Td (400/409\). Funds remain in escrow.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 582.16 495.40 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 585.16 515.60 Td (Critical) Tj ET
+0.62 0.69 0.75 RG 0.35 w 639.44 495.40 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 642.44 515.60 Td (Security) Tj ET
+0.62 0.69 0.75 RG 0.35 w 696.72 495.40 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 699.72 515.60 Td (Finance) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 458.20 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 486.20 Td (FIN-003) Tj ET
+0.62 0.69 0.75 RG 0.35 w 95.28 458.20 128.88 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 98.28 486.20 Td (Reject Disbursement on Roll Mismatch) Tj ET
+0.62 0.69 0.75 RG 0.35 w 224.16 458.20 179.00 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 227.16 486.20 Td (verifiedRoll: "2025CSB999") Tj ET
+0.62 0.69 0.75 RG 0.35 w 403.16 458.20 71.60 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 486.20 Td (1. Finance sends) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 478.40 Td (release with) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 470.60 Td (non-matching) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 462.80 Td (treasurer roll.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 474.76 458.20 107.40 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 486.20 Td (Request rejected; status remains) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 478.40 Td (APPROVED.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 582.16 458.20 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 585.16 486.20 Td (High) Tj ET
+0.62 0.69 0.75 RG 0.35 w 639.44 458.20 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 642.44 486.20 Td (Security) Tj ET
+0.62 0.69 0.75 RG 0.35 w 696.72 458.20 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 699.72 486.20 Td (Finance) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 413.20 57.28 45.00 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 449.00 Td (FIN-004) Tj ET
+0.62 0.69 0.75 RG 0.35 w 95.28 413.20 128.88 45.00 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 98.28 449.00 Td (Post-Event Reconciliation) Tj ET
+0.62 0.69 0.75 RG 0.35 w 224.16 413.20 179.00 45.00 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 227.16 449.00 Td (DISBURSED proposal submitted by "aareen") Tj ET
+0.62 0.69 0.75 RG 0.35 w 403.16 413.20 71.60 45.00 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 449.00 Td (1. "aareen" sends) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 441.20 Td (POST) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 433.40 Td (/api/proposals/{id}/reconcile) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 425.60 Td (with actualAttendees) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 417.80 Td (and invoiceSummary.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 474.76 413.20 107.40 45.00 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 449.00 Td (HTTP 200 OK. status="RECONCILED".) Tj ET
+0.62 0.69 0.75 RG 0.35 w 582.16 413.20 57.28 45.00 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 585.16 449.00 Td (High) Tj ET
+0.62 0.69 0.75 RG 0.35 w 639.44 413.20 57.28 45.00 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 642.44 449.00 Td (Positive) Tj ET
+0.62 0.69 0.75 RG 0.35 w 696.72 413.20 57.28 45.00 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 699.72 449.00 Td (Student) Tj ET
+0.080 0.390 0.490 rg BT /F2 11.00 Tf 38.00 391.20 Td (7.6 System, Health, Flyway & Scheduled Backups \(SYS\)) Tj ET
+0.12 0.25 0.38 rg 38.00 373.40 57.28 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 41.00 378.00 Td (ID) Tj ET
+0.12 0.25 0.38 rg 95.28 373.40 128.88 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 98.28 378.00 Td (Feature / Scenario) Tj ET
+0.12 0.25 0.38 rg 224.16 373.40 179.00 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 227.16 378.00 Td (Test Data & Preconditions) Tj ET
+0.12 0.25 0.38 rg 403.16 373.40 71.60 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 406.16 378.00 Td (Test Steps) Tj ET
+0.12 0.25 0.38 rg 474.76 373.40 107.40 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 477.76 378.00 Td (Expected Result) Tj ET
+0.12 0.25 0.38 rg 582.16 373.40 57.28 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 585.16 378.00 Td (Priority) Tj ET
+0.12 0.25 0.38 rg 639.44 373.40 57.28 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 642.44 378.00 Td (Type) Tj ET
+0.12 0.25 0.38 rg 696.72 373.40 57.28 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 699.72 378.00 Td (Role) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 344.00 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 364.20 Td (SYS-001) Tj ET
+0.62 0.69 0.75 RG 0.35 w 95.28 344.00 128.88 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 98.28 364.20 Td (Actuator Health Probe) Tj ET
+0.62 0.69 0.75 RG 0.35 w 224.16 344.00 179.00 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 227.16 364.20 Td (Application running) Tj ET
+0.62 0.69 0.75 RG 0.35 w 403.16 344.00 71.60 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 364.20 Td (1. Send) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 356.40 Td (unauthenticated GET) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 348.60 Td (/actuator/health.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 474.76 344.00 107.40 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 364.20 Td (HTTP 200 OK with {"status":"UP"}.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 582.16 344.00 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 585.16 364.20 Td (High) Tj ET
+0.62 0.69 0.75 RG 0.35 w 639.44 344.00 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 642.44 364.20 Td (API) Tj ET
+0.62 0.69 0.75 RG 0.35 w 696.72 344.00 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 699.72 364.20 Td (Guest) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 314.60 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 334.80 Td (SYS-002) Tj ET
+0.62 0.69 0.75 RG 0.35 w 95.28 314.60 128.88 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 98.28 334.80 Td (Flyway Schema Migration \(V1init.sql\)) Tj ET
+0.62 0.69 0.75 RG 0.35 w 224.16 314.60 179.00 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 227.16 334.80 Td (Empty DB on startup) Tj ET
+0.62 0.69 0.75 RG 0.35 w 403.16 314.60 71.60 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 334.80 Td (1. Boot Spring Boot) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 327.00 Td (against clean DB.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 474.76 314.60 107.40 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 334.80 Td (Flyway applies V1init.sql) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 327.00 Td (\(version v1\), creating all 7) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 319.20 Td (tables without errors.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 582.16 314.60 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 585.16 334.80 Td (Critical) Tj ET
+0.62 0.69 0.75 RG 0.35 w 639.44 314.60 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 642.44 334.80 Td (Integration) Tj ET
+0.62 0.69 0.75 RG 0.35 w 696.72 314.60 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 699.72 334.80 Td (System) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 285.20 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 305.40 Td (SYS-003) Tj ET
+0.62 0.69 0.75 RG 0.35 w 95.28 285.20 128.88 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 98.28 305.40 Td (Profile Isolation \(prod vs dev\)) Tj ET
+0.62 0.69 0.75 RG 0.35 w 224.16 285.20 179.00 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 227.16 305.40 Td (--spring.profiles.active=prod) Tj ET
+0.62 0.69 0.75 RG 0.35 w 403.16 285.20 71.60 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 305.40 Td (1. Start app in prod) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 297.60 Td (profile.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 474.76 285.20 107.40 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 305.40 Td (seedDemoData \(@Profile\("dev"\)\)) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 297.60 Td (does not execute; H2 console) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 289.80 Td (disabled.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 582.16 285.20 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 585.16 305.40 Td (High) Tj ET
+0.62 0.69 0.75 RG 0.35 w 639.44 285.20 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 642.44 305.40 Td (Security) Tj ET
+0.62 0.69 0.75 RG 0.35 w 696.72 285.20 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 699.72 305.40 Td (DevOps) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 255.80 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 276.00 Td (SYS-004) Tj ET
+0.62 0.69 0.75 RG 0.35 w 95.28 255.80 128.88 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 98.28 276.00 Td (H2 Online Backup & Pruning) Tj ET
+0.62 0.69 0.75 RG 0.35 w 224.16 255.80 179.00 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 227.16 276.00 Td (jdbc:h2:file: datasource) Tj ET
+0.62 0.69 0.75 RG 0.35 w 403.16 255.80 71.60 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 276.00 Td (1. Trigger) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 268.20 Td (DatabaseBackupScheduler.runScheduledBackup\(\).) Tj ET
+0.62 0.69 0.75 RG 0.35 w 474.76 255.80 107.40 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 276.00 Td (Zip backup created in ./backups/) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 268.20 Td (and old backups beyond) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 260.40 Td (retainCount pruned.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 582.16 255.80 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 585.16 276.00 Td (Medium) Tj ET
+0.62 0.69 0.75 RG 0.35 w 639.44 255.80 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 642.44 276.00 Td (System) Tj ET
+0.62 0.69 0.75 RG 0.35 w 696.72 255.80 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 699.72 276.00 Td (System) Tj ET
+0.080 0.390 0.490 rg BT /F2 11.00 Tf 38.00 233.80 Td (7.7 Frontend UI, Wizard, Dark Mode & Signature Pad \(UI\)) Tj ET
+0.12 0.25 0.38 rg 38.00 216.00 57.28 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 41.00 220.60 Td (ID) Tj ET
+0.12 0.25 0.38 rg 95.28 216.00 128.88 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 98.28 220.60 Td (Feature / Scenario) Tj ET
+0.12 0.25 0.38 rg 224.16 216.00 179.00 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 227.16 220.60 Td (Test Data & Preconditions) Tj ET
+0.12 0.25 0.38 rg 403.16 216.00 71.60 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 406.16 220.60 Td (Test Steps) Tj ET
+0.12 0.25 0.38 rg 474.76 216.00 107.40 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 477.76 220.60 Td (Expected Result) Tj ET
+0.12 0.25 0.38 rg 582.16 216.00 57.28 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 585.16 220.60 Td (Priority) Tj ET
+0.12 0.25 0.38 rg 639.44 216.00 57.28 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 642.44 220.60 Td (Type) Tj ET
+0.12 0.25 0.38 rg 696.72 216.00 57.28 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 699.72 220.60 Td (Role) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 178.80 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 206.80 Td (UI-001) Tj ET
+0.62 0.69 0.75 RG 0.35 w 95.28 178.80 128.88 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 98.28 206.80 Td (Landing Page & Role Deep-Linking) Tj ET
+0.62 0.69 0.75 RG 0.35 w 224.16 178.80 179.00 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 227.16 206.80 Td (Unauthenticated user on /) Tj ET
+0.62 0.69 0.75 RG 0.35 w 403.16 178.80 71.60 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 206.80 Td (1. Click Dean of) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 199.00 Td (Student Affairs CTA) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 191.20 Td (on Landing Page.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 474.76 178.80 107.40 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 206.80 Td (Navigates to) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 199.00 Td (/login.html?role=dean \(or) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 191.20 Td (/login?role=dean\) with Dean tab) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 183.40 Td (active.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 582.16 178.80 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 585.16 206.80 Td (High) Tj ET
+0.62 0.69 0.75 RG 0.35 w 639.44 178.80 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 642.44 206.80 Td (UI) Tj ET
+0.62 0.69 0.75 RG 0.35 w 696.72 178.80 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 699.72 206.80 Td (Guest) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 141.60 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 169.60 Td (UI-002) Tj ET
+0.62 0.69 0.75 RG 0.35 w 95.28 141.60 128.88 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 98.28 169.60 Td (Registration Pending Banner) Tj ET
+0.62 0.69 0.75 RG 0.35 w 224.16 141.60 179.00 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 227.16 169.60 Td (On login.html) Tj ET
+0.62 0.69 0.75 RG 0.35 w 403.16 141.60 71.60 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 169.60 Td (1. Fill valid) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 161.80 Td (username, roll,) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 154.00 Td (password and click) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 146.20 Td (Register.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 474.76 141.60 107.40 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 169.60 Td (Green confirmation banner) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 161.80 Td (appears; form resets; user not) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 154.00 Td (redirected.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 582.16 141.60 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 585.16 169.60 Td (High) Tj ET
+0.62 0.69 0.75 RG 0.35 w 639.44 141.60 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 642.44 169.60 Td (UI) Tj ET
+0.62 0.69 0.75 RG 0.35 w 696.72 141.60 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 699.72 169.60 Td (Guest) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 112.20 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 132.40 Td (UI-003) Tj ET
+0.62 0.69 0.75 RG 0.35 w 95.28 112.20 128.88 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 98.28 132.40 Td (50-Word Wizard Validation) Tj ET
+0.62 0.69 0.75 RG 0.35 w 224.16 112.20 179.00 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 227.16 132.40 Td (On Step 2 \(purpose with 12 words\)) Tj ET
+0.62 0.69 0.75 RG 0.35 w 403.16 112.20 71.60 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 132.40 Td (1. Click Continue to) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 124.60 Td (Next Step.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 474.76 112.20 107.40 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 132.40 Td (Navigation blocked; red word) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 124.60 Td (badge shows 12 / 50 words and) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 116.80 Td (error message shown.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 582.16 112.20 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 585.16 132.40 Td (High) Tj ET
+0.62 0.69 0.75 RG 0.35 w 639.44 112.20 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 642.44 132.40 Td (Validation) Tj ET
+0.62 0.69 0.75 RG 0.35 w 696.72 112.20 57.28 29.40 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 699.72 132.40 Td (Student) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 75.00 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 103.00 Td (UI-004) Tj ET
+0.62 0.69 0.75 RG 0.35 w 95.28 75.00 128.88 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 98.28 103.00 Td (Quick-Fill Preset Template) Tj ET
+0.62 0.69 0.75 RG 0.35 w 224.16 75.00 179.00 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 227.16 103.00 Td (On Grant Wizard) Tj ET
+0.62 0.69 0.75 RG 0.35 w 403.16 75.00 71.60 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 103.00 Td (1. Click 36h) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 95.20 Td (Hackathon preset) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 87.40 Td (chip.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 474.76 75.00 107.40 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 103.00 Td (All 6 steps populate with) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 95.20 Td (>=50-word narratives, dates, and) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 87.40 Td (3 budget items; badges turn) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 79.60 Td (green.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 582.16 75.00 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 585.16 103.00 Td (Medium) Tj ET
+0.62 0.69 0.75 RG 0.35 w 639.44 75.00 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 642.44 103.00 Td (UI) Tj ET
+0.62 0.69 0.75 RG 0.35 w 696.72 75.00 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 699.72 103.00 Td (Student) Tj ET
+0.42 0.48 0.53 rg BT /F1 7 Tf 710 17 Td (Page 6 of 9) Tj ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 792 612] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 15 0 R >>
+endobj
+17 0 obj
+<< /Length 21646 >>
+stream
+0.12 0.25 0.38 rg BT /F2 8 Tf 38 590 Td (CAMPUS CLUB GRANTS & BUDGET APPROVAL PORTAL) Tj ET
+0.75 0.80 0.84 RG 0.5 w 38 584 m 754 584 l S
+0.12 0.25 0.38 rg 38.00 554.20 57.28 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 41.00 558.80 Td (ID) Tj ET
+0.12 0.25 0.38 rg 95.28 554.20 128.88 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 98.28 558.80 Td (Feature / Scenario) Tj ET
+0.12 0.25 0.38 rg 224.16 554.20 179.00 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 227.16 558.80 Td (Test Data & Preconditions) Tj ET
+0.12 0.25 0.38 rg 403.16 554.20 71.60 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 406.16 558.80 Td (Test Steps) Tj ET
+0.12 0.25 0.38 rg 474.76 554.20 107.40 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 477.76 558.80 Td (Expected Result) Tj ET
+0.12 0.25 0.38 rg 582.16 554.20 57.28 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 585.16 558.80 Td (Priority) Tj ET
+0.12 0.25 0.38 rg 639.44 554.20 57.28 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 642.44 558.80 Td (Type) Tj ET
+0.12 0.25 0.38 rg 696.72 554.20 57.28 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 699.72 558.80 Td (Role) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 517.00 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 545.00 Td (UI-005) Tj ET
+0.62 0.69 0.75 RG 0.35 w 95.28 517.00 128.88 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 98.28 545.00 Td (Dark Mode Toggle & Persistence) Tj ET
+0.62 0.69 0.75 RG 0.35 w 224.16 517.00 179.00 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 227.16 545.00 Td (Any page) Tj ET
+0.62 0.69 0.75 RG 0.35 w 403.16 517.00 71.60 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 545.00 Td (1. Click) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 537.20 Td (#themeToggleBtn) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 529.40 Td (\(Dark\). 2. Reload) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 521.60 Td (page \(F5\).) Tj ET
+0.62 0.69 0.75 RG 0.35 w 474.76 517.00 107.40 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 545.00 Td (data-theme="dark" persists via) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 537.20 Td (localStorage; high contrast) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 529.40 Td (across cards and Dossier modal.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 582.16 517.00 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 585.16 545.00 Td (High) Tj ET
+0.62 0.69 0.75 RG 0.35 w 639.44 517.00 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 642.44 545.00 Td (UI) Tj ET
+0.62 0.69 0.75 RG 0.35 w 696.72 517.00 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 699.72 545.00 Td (All) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 472.00 57.28 45.00 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 507.80 Td (UI-006) Tj ET
+0.62 0.69 0.75 RG 0.35 w 95.28 472.00 128.88 45.00 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 98.28 507.80 Td (Dean Signature Pad & Dossier Render) Tj ET
+0.62 0.69 0.75 RG 0.35 w 224.16 472.00 179.00 45.00 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 227.16 507.80 Td (In #grantAdjudicationModal) Tj ET
+0.62 0.69 0.75 RG 0.35 w 403.16 472.00 71.60 45.00 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 507.80 Td (1. Click Auto-Sign) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 500.00 Td (Name \(or draw on) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 492.20 Td (<canvas>\). 2.) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 484.40 Td (Approve. 3. Open View) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 476.60 Td (Dossier.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 474.76 472.00 107.40 45.00 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 507.80 Td (PNG signature captured, saved,) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 500.00 Td (and rendered in Section 7 of) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 492.20 Td (Dossier modal.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 582.16 472.00 57.28 45.00 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 585.16 507.80 Td (High) Tj ET
+0.62 0.69 0.75 RG 0.35 w 639.44 472.00 57.28 45.00 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 642.44 507.80 Td (UI) Tj ET
+0.62 0.69 0.75 RG 0.35 w 696.72 472.00 57.28 45.00 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 699.72 507.80 Td (Dean) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 434.80 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 462.80 Td (UI-007) Tj ET
+0.62 0.69 0.75 RG 0.35 w 95.28 434.80 128.88 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 98.28 462.80 Td (Responsive & Reduced Motion) Tj ET
+0.62 0.69 0.75 RG 0.35 w 224.16 434.80 179.00 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 227.16 462.80 Td (Viewport 375x667 / prefers-reduced-motion: reduce) Tj ET
+0.62 0.69 0.75 RG 0.35 w 403.16 434.80 71.60 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 462.80 Td (1. Resize to mobile) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 406.16 455.00 Td (width.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 474.76 434.80 107.40 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 462.80 Td (Dashboard stacks to 1 column) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 455.00 Td (cleanly; no horizontal overflow;) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 447.20 Td (animations disabled when reduced) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 477.76 439.40 Td (motion set.) Tj ET
+0.62 0.69 0.75 RG 0.35 w 582.16 434.80 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 585.16 462.80 Td (Medium) Tj ET
+0.62 0.69 0.75 RG 0.35 w 639.44 434.80 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 642.44 462.80 Td (UI) Tj ET
+0.62 0.69 0.75 RG 0.35 w 696.72 434.80 57.28 37.20 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 699.72 462.80 Td (All) Tj ET
+0.100 0.280 0.420 rg BT /F2 14.00 Tf 38.00 409.80 Td (8. Dedicated REST API Test Table) Tj ET
+0.12 0.25 0.38 rg 38.00 389.00 87.51 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 41.00 393.60 Td (API Test ID) Tj ET
+0.12 0.25 0.38 rg 125.51 389.00 63.64 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 128.51 393.60 Td (Verb) Tj ET
+0.12 0.25 0.38 rg 189.16 389.00 63.64 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 192.16 393.60 Td (Endpoint) Tj ET
+0.12 0.25 0.38 rg 252.80 389.00 63.64 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 255.80 393.60 Td (Purpose) Tj ET
+0.12 0.25 0.38 rg 316.44 389.00 167.07 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 319.44 393.60 Td (Request Body / Params) Tj ET
+0.12 0.25 0.38 rg 483.51 389.00 119.33 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 486.51 393.60 Td (Expected Status) Tj ET
+0.12 0.25 0.38 rg 602.84 389.00 151.16 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 605.84 393.60 Td (Validation Criteria) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 367.40 87.51 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 379.80 Td (API-AUTH-01) Tj ET
+0.62 0.69 0.75 RG 0.35 w 125.51 367.40 63.64 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 128.51 379.80 Td (POST) Tj ET
+0.62 0.69 0.75 RG 0.35 w 189.16 367.40 63.64 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 192.16 379.80 Td (/api/register) Tj ET
+0.62 0.69 0.75 RG 0.35 w 252.80 367.40 63.64 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 255.80 379.80 Td (Register pending) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 255.80 372.00 Td (student) Tj ET
+0.62 0.69 0.75 RG 0.35 w 316.44 367.40 167.07 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 319.44 379.80 Td ({username, password, rollNumber}) Tj ET
+0.62 0.69 0.75 RG 0.35 w 483.51 367.40 119.33 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 486.51 379.80 Td (201) Tj ET
+0.62 0.69 0.75 RG 0.35 w 602.84 367.40 151.16 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 605.84 379.80 Td (Student saved with accountStatus="PENDING") Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 345.80 87.51 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 358.20 Td (API-AUTH-02) Tj ET
+0.62 0.69 0.75 RG 0.35 w 125.51 345.80 63.64 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 128.51 358.20 Td (POST) Tj ET
+0.62 0.69 0.75 RG 0.35 w 189.16 345.80 63.64 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 192.16 358.20 Td (/login) Tj ET
+0.62 0.69 0.75 RG 0.35 w 252.80 345.80 63.64 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 255.80 358.20 Td (Student form login) Tj ET
+0.62 0.69 0.75 RG 0.35 w 316.44 345.80 167.07 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 319.44 358.20 Td (Form: username, password) Tj ET
+0.62 0.69 0.75 RG 0.35 w 483.51 345.80 119.33 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 486.51 358.20 Td (204) Tj ET
+0.62 0.69 0.75 RG 0.35 w 602.84 345.80 151.16 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 605.84 358.20 Td (Session cookie set \(401 if PENDING or wrong) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 605.84 350.40 Td (pass\)) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 332.00 87.51 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 336.60 Td (API-AUTH-03) Tj ET
+0.62 0.69 0.75 RG 0.35 w 125.51 332.00 63.64 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 128.51 336.60 Td (POST) Tj ET
+0.62 0.69 0.75 RG 0.35 w 189.16 332.00 63.64 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 192.16 336.60 Td (/api/staff-login) Tj ET
+0.62 0.69 0.75 RG 0.35 w 252.80 332.00 63.64 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 255.80 336.60 Td (Dean/Finance login) Tj ET
+0.62 0.69 0.75 RG 0.35 w 316.44 332.00 167.07 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 319.44 336.60 Td ({staffId, passcode, role}) Tj ET
+0.62 0.69 0.75 RG 0.35 w 483.51 332.00 119.33 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 486.51 336.60 Td (200) Tj ET
+0.62 0.69 0.75 RG 0.35 w 602.84 332.00 151.16 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 605.84 336.60 Td (Role & fullName returned \(403 on role mismatch\)) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 310.40 87.51 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 322.80 Td (API-AUTH-04) Tj ET
+0.62 0.69 0.75 RG 0.35 w 125.51 310.40 63.64 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 128.51 322.80 Td (GET) Tj ET
+0.62 0.69 0.75 RG 0.35 w 189.16 310.40 63.64 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 192.16 322.80 Td (/api/session) Tj ET
+0.62 0.69 0.75 RG 0.35 w 252.80 310.40 63.64 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 255.80 322.80 Td (Fetch session +) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 255.80 315.00 Td (CSRF) Tj ET
+0.62 0.69 0.75 RG 0.35 w 316.44 310.40 167.07 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 319.44 322.80 Td (Cookie) Tj ET
+0.62 0.69 0.75 RG 0.35 w 483.51 310.40 119.33 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 486.51 322.80 Td (200) Tj ET
+0.62 0.69 0.75 RG 0.35 w 602.84 310.40 151.16 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 605.84 322.80 Td (Returns csrf, username, role, offices) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 288.80 87.51 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 301.20 Td (API-USER-01) Tj ET
+0.62 0.69 0.75 RG 0.35 w 125.51 288.80 63.64 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 128.51 301.20 Td (GET) Tj ET
+0.62 0.69 0.75 RG 0.35 w 189.16 288.80 63.64 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 192.16 301.20 Td (/api/dean/users) Tj ET
+0.62 0.69 0.75 RG 0.35 w 252.80 288.80 63.64 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 255.80 301.20 Td (List student) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 255.80 293.40 Td (accounts) Tj ET
+0.62 0.69 0.75 RG 0.35 w 316.44 288.80 167.07 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 319.44 301.20 Td (Dean session) Tj ET
+0.62 0.69 0.75 RG 0.35 w 483.51 288.80 119.33 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 486.51 301.20 Td (200) Tj ET
+0.62 0.69 0.75 RG 0.35 w 602.84 288.80 151.16 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 605.84 301.20 Td (JSON array of StudentAccountView) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 275.00 87.51 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 279.60 Td (API-USER-02) Tj ET
+0.62 0.69 0.75 RG 0.35 w 125.51 275.00 63.64 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 128.51 279.60 Td (POST) Tj ET
+0.62 0.69 0.75 RG 0.35 w 189.16 275.00 63.64 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 192.16 279.60 Td (/api/dean/users/{id}/approve) Tj ET
+0.62 0.69 0.75 RG 0.35 w 252.80 275.00 63.64 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 255.80 279.60 Td (Approve student) Tj ET
+0.62 0.69 0.75 RG 0.35 w 316.44 275.00 167.07 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 319.44 279.60 Td (Dean session + CSRF) Tj ET
+0.62 0.69 0.75 RG 0.35 w 483.51 275.00 119.33 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 486.51 279.60 Td (200) Tj ET
+0.62 0.69 0.75 RG 0.35 w 602.84 275.00 151.16 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 605.84 279.60 Td (accountStatus="APPROVED", approvedByStaffId set) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 253.40 87.51 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 265.80 Td (API-PROP-01) Tj ET
+0.62 0.69 0.75 RG 0.35 w 125.51 253.40 63.64 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 128.51 265.80 Td (GET) Tj ET
+0.62 0.69 0.75 RG 0.35 w 189.16 253.40 63.64 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 192.16 265.80 Td (/api/proposals) Tj ET
+0.62 0.69 0.75 RG 0.35 w 252.80 253.40 63.64 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 255.80 265.80 Td (List proposals) Tj ET
+0.62 0.69 0.75 RG 0.35 w 316.44 253.40 167.07 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 319.44 265.80 Td (Optional ?q=) Tj ET
+0.62 0.69 0.75 RG 0.35 w 483.51 253.40 119.33 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 486.51 265.80 Td (200) Tj ET
+0.62 0.69 0.75 RG 0.35 w 602.84 253.40 151.16 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 605.84 265.80 Td (Array of ProposalView; OTP masked if) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 605.84 258.00 Td (unauthorized) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 231.80 87.51 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 244.20 Td (API-PROP-02) Tj ET
+0.62 0.69 0.75 RG 0.35 w 125.51 231.80 63.64 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 128.51 244.20 Td (POST) Tj ET
+0.62 0.69 0.75 RG 0.35 w 189.16 231.80 63.64 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 192.16 244.20 Td (/api/proposals) Tj ET
+0.62 0.69 0.75 RG 0.35 w 252.80 231.80 63.64 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 255.80 244.20 Td (Submit grant) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 255.80 236.40 Td (proposal) Tj ET
+0.62 0.69 0.75 RG 0.35 w 316.44 231.80 167.07 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 319.44 244.20 Td (ProposalSubmission JSON) Tj ET
+0.62 0.69 0.75 RG 0.35 w 483.51 231.80 119.33 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 486.51 244.20 Td (201) Tj ET
+0.62 0.69 0.75 RG 0.35 w 602.84 231.80 151.16 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 605.84 244.20 Td (status="SUBMITTED"; 409 on venue/delinquency) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 605.84 236.40 Td (lock) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 210.20 87.51 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 222.60 Td (API-DEAN-01) Tj ET
+0.62 0.69 0.75 RG 0.35 w 125.51 210.20 63.64 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 128.51 222.60 Td (GET) Tj ET
+0.62 0.69 0.75 RG 0.35 w 189.16 210.20 63.64 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 192.16 222.60 Td (/api/dean/metrics) Tj ET
+0.62 0.69 0.75 RG 0.35 w 252.80 210.20 63.64 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 255.80 222.60 Td (Treasury pool) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 255.80 214.80 Td (metrics) Tj ET
+0.62 0.69 0.75 RG 0.35 w 316.44 210.20 167.07 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 319.44 222.60 Td (Dean session) Tj ET
+0.62 0.69 0.75 RG 0.35 w 483.51 210.20 119.33 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 486.51 222.60 Td (200) Tj ET
+0.62 0.69 0.75 RG 0.35 w 602.84 210.20 151.16 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 605.84 222.60 Td (totalBudget, committedBudget, disbursedBudget,) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 605.84 214.80 Td (availableBudget) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 188.60 87.51 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 201.00 Td (API-DEAN-02) Tj ET
+0.62 0.69 0.75 RG 0.35 w 125.51 188.60 63.64 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 128.51 201.00 Td (POST) Tj ET
+0.62 0.69 0.75 RG 0.35 w 189.16 188.60 63.64 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 192.16 201.00 Td (/api/dean/proposals/{id}/approve) Tj ET
+0.62 0.69 0.75 RG 0.35 w 252.80 188.60 63.64 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 255.80 201.00 Td (Approve/adjust +) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 255.80 193.20 Td (sign) Tj ET
+0.62 0.69 0.75 RG 0.35 w 316.44 188.60 167.07 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 319.44 201.00 Td ({approvedAmount, priority, note, signature}) Tj ET
+0.62 0.69 0.75 RG 0.35 w 483.51 188.60 119.33 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 486.51 201.00 Td (200) Tj ET
+0.62 0.69 0.75 RG 0.35 w 602.84 188.60 151.16 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 605.84 201.00 Td (Escrow updated; handoverOtp + deanSignature) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 605.84 193.20 Td (saved) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 174.80 87.51 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 179.40 Td (API-DEAN-03) Tj ET
+0.62 0.69 0.75 RG 0.35 w 125.51 174.80 63.64 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 128.51 179.40 Td (POST) Tj ET
+0.62 0.69 0.75 RG 0.35 w 189.16 174.80 63.64 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 192.16 179.40 Td (/api/dean/proposals/{id}/reject) Tj ET
+0.62 0.69 0.75 RG 0.35 w 252.80 174.80 63.64 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 255.80 179.40 Td (Reject proposal) Tj ET
+0.62 0.69 0.75 RG 0.35 w 316.44 174.80 167.07 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 319.44 179.40 Td ({reason}) Tj ET
+0.62 0.69 0.75 RG 0.35 w 483.51 174.80 119.33 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 486.51 179.40 Td (200) Tj ET
+0.62 0.69 0.75 RG 0.35 w 602.84 174.80 151.16 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 605.84 179.40 Td (status="REJECTED"; prior escrow released) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 153.20 87.51 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 165.60 Td (API-FIN-01) Tj ET
+0.62 0.69 0.75 RG 0.35 w 125.51 153.20 63.64 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 128.51 165.60 Td (GET) Tj ET
+0.62 0.69 0.75 RG 0.35 w 189.16 153.20 63.64 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 192.16 165.60 Td (/api/finance/disbursements) Tj ET
+0.62 0.69 0.75 RG 0.35 w 252.80 153.20 63.64 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 255.80 165.60 Td (View approved) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 255.80 157.80 Td (queue) Tj ET
+0.62 0.69 0.75 RG 0.35 w 316.44 153.20 167.07 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 319.44 165.60 Td (Finance session) Tj ET
+0.62 0.69 0.75 RG 0.35 w 483.51 153.20 119.33 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 486.51 165.60 Td (200) Tj ET
+0.62 0.69 0.75 RG 0.35 w 602.84 153.20 151.16 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 605.84 165.60 Td (List of approved/disbursed proposals) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 131.60 87.51 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 144.00 Td (API-FIN-02) Tj ET
+0.62 0.69 0.75 RG 0.35 w 125.51 131.60 63.64 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 128.51 144.00 Td (POST) Tj ET
+0.62 0.69 0.75 RG 0.35 w 189.16 131.60 63.64 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 192.16 144.00 Td (/api/finance/disbursements/{id}/release) Tj ET
+0.62 0.69 0.75 RG 0.35 w 252.80 131.60 63.64 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 255.80 144.00 Td (Release funds via) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 255.80 136.20 Td (OTP) Tj ET
+0.62 0.69 0.75 RG 0.35 w 316.44 131.60 167.07 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 319.44 144.00 Td ({handoverOtp, verifiedRoll}) Tj ET
+0.62 0.69 0.75 RG 0.35 w 483.51 131.60 119.33 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 486.51 144.00 Td (200) Tj ET
+0.62 0.69 0.75 RG 0.35 w 602.84 131.60 151.16 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 605.84 144.00 Td (status="DISBURSED"; disbursedBudget incremented) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 110.00 87.51 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 122.40 Td (API-PROP-03) Tj ET
+0.62 0.69 0.75 RG 0.35 w 125.51 110.00 63.64 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 128.51 122.40 Td (POST) Tj ET
+0.62 0.69 0.75 RG 0.35 w 189.16 110.00 63.64 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 192.16 122.40 Td (/api/proposals/{id}/reconcile) Tj ET
+0.62 0.69 0.75 RG 0.35 w 252.80 110.00 63.64 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 255.80 122.40 Td (Reconcile event) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 255.80 114.60 Td (bills) Tj ET
+0.62 0.69 0.75 RG 0.35 w 316.44 110.00 167.07 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 319.44 122.40 Td ({actualAttendees, invoiceSummary}) Tj ET
+0.62 0.69 0.75 RG 0.35 w 483.51 110.00 119.33 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 486.51 122.40 Td (200) Tj ET
+0.62 0.69 0.75 RG 0.35 w 602.84 110.00 151.16 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 605.84 122.40 Td (status="RECONCILED") Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 96.20 87.51 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 100.80 Td (API-SYS-01) Tj ET
+0.62 0.69 0.75 RG 0.35 w 125.51 96.20 63.64 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 128.51 100.80 Td (GET) Tj ET
+0.62 0.69 0.75 RG 0.35 w 189.16 96.20 63.64 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 192.16 100.80 Td (/actuator/health) Tj ET
+0.62 0.69 0.75 RG 0.35 w 252.80 96.20 63.64 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 255.80 100.80 Td (Health probe) Tj ET
+0.62 0.69 0.75 RG 0.35 w 316.44 96.20 167.07 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 319.44 100.80 Td (None) Tj ET
+0.62 0.69 0.75 RG 0.35 w 483.51 96.20 119.33 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 486.51 100.80 Td (200) Tj ET
+0.62 0.69 0.75 RG 0.35 w 602.84 96.20 151.16 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 605.84 100.80 Td ({"status":"UP"}) Tj ET
+0.100 0.280 0.420 rg BT /F2 14.00 Tf 38.00 71.20 Td (9. End-to-End \(E2E\) Test Scenarios) Tj ET
+0.42 0.48 0.53 rg BT /F1 7 Tf 710 17 Td (Page 7 of 9) Tj ET
+endstream
+endobj
+18 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 792 612] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 17 0 R >>
+endobj
+19 0 obj
+<< /Length 8058 >>
+stream
+0.12 0.25 0.38 rg BT /F2 8 Tf 38 590 Td (CAMPUS CLUB GRANTS & BUDGET APPROVAL PORTAL) Tj ET
+0.75 0.80 0.84 RG 0.5 w 38 584 m 754 584 l S
+0.080 0.390 0.490 rg BT /F2 11.00 Tf 38.00 553.00 Td (E2E Scenario 1: New Student Onboarding -> Admin Approval -> Grant Submission) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 539.00 Td (* Goal: Verify end-to-end registration gating, Admin approval, and proposal creation.) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 527.00 Td (* Steps:) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 515.00 Td (- Guest opens /login.html, enters new_lead / 2025CSB088 / StrongPass12, clicks Register.) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 503.00 Td (- Confirmation banner shows PENDING status; attempting Sign In returns 401.) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 491.00 Td (- Dean signs in \(dean\), approves new_lead in New User Registration Approvals.) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 479.00 Td (- new_lead signs in successfully \(once assigned a club office, submits a 6-step proposal using a preset\).) Tj ET
+0.080 0.390 0.490 rg BT /F2 11.00 Tf 38.00 462.00 Td (E2E Scenario 2: Full Grant Lifecycle \(Submit -> Adjust & Sign -> OTP Disburse -> Reconcile\)) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 448.00 Td (* Goal: Verify atomic treasury accounting across all 3 roles.) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 436.00 Td (* Steps:) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 424.00 Td (- aareen \(ACM President\) submits a INR 30,000 proposal; status is SUBMITTED.) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 412.00 Td (- dean opens Approve & Adjust, sets allocation to INR 25,000 \(85%\), clicks Auto-Sign Name, and clicks Approve & Lock Escrow.) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 400.00 Td (- Verify committedBudget increases by INR 25,000, approvedByName is recorded, and 6-digit OTP appears for aareen.) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 388.00 Td (- finance enters 2025CSB001 and the 6-digit OTP, clicks Disburse.) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 376.00 Td (- Verify committedBudget decreases by INR 25,000 and disbursedBudget increases by INR 25,000.) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 364.00 Td (- aareen submits post-event reconciliation; status becomes RECONCILED.) Tj ET
+0.080 0.390 0.490 rg BT /F2 11.00 Tf 38.00 347.00 Td (E2E Scenario 3: Anti-Exploit Guards \(Venue Collision & Treasury Cap\)) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 333.00 Td (* Goal: Verify concurrent venue double-booking and budget overdraw are blocked.) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 321.00 Td (* Steps:) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 309.00 Td (- aareen submits proposal for Main Auditorium on D+30.) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 297.00 Td (- alex \(ROBOTICS\) attempts to submit for Main Auditorium on D+30 -> blocked with 409 Conflict.) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 285.00 Td (- dean attempts to approve a grant exceeding availableBudget -> blocked with 409 Conflict.) Tj ET
+0.100 0.280 0.420 rg BT /F2 14.00 Tf 38.00 265.00 Td (10. Regression Test Checklist) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 248.00 Td (* [ ] Automated Backend Suite: Run mvn test \(all 8 tests in PortalTest pass\).) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 236.00 Td (* [ ] JavaScript Syntax Check: Run node --check src/main/resources/static/portal.js \(zero syntax errors\).) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 224.00 Td (* [ ] Production Packaging: Run mvn package -DskipTests and verify target/club-ledger-1.0.0.jar builds cleanly.) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 212.00 Td (* [ ] Flyway & Supabase Check: Boot with --spring.profiles.active=prod against PostgreSQL and verify GET /actuator/health returns {"status":"UP"}.) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 200.00 Td (* [ ] Dark Mode & Dossier Print Check: Toggle Dark Mode, open Official Dossier Modal, verify contrast and signature rendering.) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 188.00 Td (* [ ] Security Baseline: Confirm unauthenticated GET /api/dean/proposals and GET /api/finance/disbursements return 401, and Student calls return 403.) Tj ET
+0.100 0.280 0.420 rg BT /F2 14.00 Tf 38.00 168.00 Td (11. Requirements Traceability Matrix \(RTM\)) Tj ET
+0.12 0.25 0.38 rg 38.00 146.20 179.00 14.80 re f
+1.000 1.000 1.000 rg BT /F2 7.20 Tf 41.00 150.80 Td (Requirement ID) Tj ET
+0.12 0.25 0.38 rg 217.00 146.20 179.00 14.80 re f
+1.000 1.000 1.000 rg BT /F2 7.20 Tf 220.00 150.80 Td (Requirement Description) Tj ET
+0.12 0.25 0.38 rg 396.00 146.20 179.00 14.80 re f
+1.000 1.000 1.000 rg BT /F2 7.20 Tf 399.00 150.80 Td (Test Case IDs) Tj ET
+0.12 0.25 0.38 rg 575.00 146.20 179.00 14.80 re f
+1.000 1.000 1.000 rg BT /F2 7.20 Tf 578.00 150.80 Td (Verification Method) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 122.60 179.00 23.60 re S
+0.120 0.160 0.200 rg BT /F1 7.20 Tf 41.00 136.00 Td (FR-1) Tj ET
+0.62 0.69 0.75 RG 0.35 w 217.00 122.60 179.00 23.60 re S
+0.120 0.160 0.200 rg BT /F1 7.20 Tf 220.00 136.00 Td (Student Registration & Admin Approval Gating) Tj ET
+0.62 0.69 0.75 RG 0.35 w 396.00 122.60 179.00 23.60 re S
+0.120 0.160 0.200 rg BT /F1 7.20 Tf 399.00 136.00 Td (AUTH-001, AUTH-002, USER-001, USER-002, USER-003,) Tj ET
+0.120 0.160 0.200 rg BT /F1 7.20 Tf 399.00 127.20 Td (UI-002) Tj ET
+0.62 0.69 0.75 RG 0.35 w 575.00 122.60 179.00 23.60 re S
+0.120 0.160 0.200 rg BT /F1 7.20 Tf 578.00 136.00 Td (Automated Integration \(PortalTest\) + UI) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 99.00 179.00 23.60 re S
+0.120 0.160 0.200 rg BT /F1 7.20 Tf 41.00 112.40 Td (FR-2) Tj ET
+0.62 0.69 0.75 RG 0.35 w 217.00 99.00 179.00 23.60 re S
+0.120 0.160 0.200 rg BT /F1 7.20 Tf 220.00 112.40 Td (Multi-Role Authentication, CSRF & Rate Limiting) Tj ET
+0.62 0.69 0.75 RG 0.35 w 396.00 99.00 179.00 23.60 re S
+0.120 0.160 0.200 rg BT /F1 7.20 Tf 399.00 112.40 Td (AUTH-006, AUTH-007, AUTH-008, AUTH-009, AUTH-010,) Tj ET
+0.120 0.160 0.200 rg BT /F1 7.20 Tf 399.00 103.60 Td (AUTH-011) Tj ET
+0.62 0.69 0.75 RG 0.35 w 575.00 99.00 179.00 23.60 re S
+0.120 0.160 0.200 rg BT /F1 7.20 Tf 578.00 112.40 Td (Automated Integration + Security) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 84.20 179.00 14.80 re S
+0.120 0.160 0.200 rg BT /F1 7.20 Tf 41.00 88.80 Td (FR-3) Tj ET
+0.62 0.69 0.75 RG 0.35 w 217.00 84.20 179.00 14.80 re S
+0.120 0.160 0.200 rg BT /F1 7.20 Tf 220.00 88.80 Td (6-Step Proposal Wizard & 50-Word Validation) Tj ET
+0.62 0.69 0.75 RG 0.35 w 396.00 84.20 179.00 14.80 re S
+0.120 0.160 0.200 rg BT /F1 7.20 Tf 399.00 88.80 Td (PROP-001, PROP-005, UI-003, UI-004) Tj ET
+0.62 0.69 0.75 RG 0.35 w 575.00 84.20 179.00 14.80 re S
+0.120 0.160 0.200 rg BT /F1 7.20 Tf 578.00 88.80 Td (Automated Integration + Manual UI) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 69.40 179.00 14.80 re S
+0.120 0.160 0.200 rg BT /F1 7.20 Tf 41.00 74.00 Td (FR-4) Tj ET
+0.62 0.69 0.75 RG 0.35 w 217.00 69.40 179.00 14.80 re S
+0.120 0.160 0.200 rg BT /F1 7.20 Tf 220.00 74.00 Td (Anti-Exploit Locks \(Officer, Venue, Delinquency\)) Tj ET
+0.62 0.69 0.75 RG 0.35 w 396.00 69.40 179.00 14.80 re S
+0.120 0.160 0.200 rg BT /F1 7.20 Tf 399.00 74.00 Td (PROP-002, PROP-003, PROP-004) Tj ET
+0.62 0.69 0.75 RG 0.35 w 575.00 69.40 179.00 14.80 re S
+0.120 0.160 0.200 rg BT /F1 7.20 Tf 578.00 74.00 Td (Automated Integration \(PortalTest\)) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 54.60 179.00 14.80 re S
+0.120 0.160 0.200 rg BT /F1 7.20 Tf 41.00 59.20 Td (FR-5) Tj ET
+0.62 0.69 0.75 RG 0.35 w 217.00 54.60 179.00 14.80 re S
+0.120 0.160 0.200 rg BT /F1 7.20 Tf 220.00 59.20 Td (Dean Grant Adjustment & Atomic Escrow Lock) Tj ET
+0.62 0.69 0.75 RG 0.35 w 396.00 54.60 179.00 14.80 re S
+0.120 0.160 0.200 rg BT /F1 7.20 Tf 399.00 59.20 Td (DEAN-001, DEAN-002, DEAN-003, DEAN-006) Tj ET
+0.62 0.69 0.75 RG 0.35 w 575.00 54.60 179.00 14.80 re S
+0.120 0.160 0.200 rg BT /F1 7.20 Tf 578.00 59.20 Td (Automated Integration + Manual UI) Tj ET
+0.42 0.48 0.53 rg BT /F1 7 Tf 710 17 Td (Page 8 of 9) Tj ET
+endstream
+endobj
+20 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 792 612] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 19 0 R >>
+endobj
+21 0 obj
+<< /Length 14483 >>
+stream
+0.12 0.25 0.38 rg BT /F2 8 Tf 38 590 Td (CAMPUS CLUB GRANTS & BUDGET APPROVAL PORTAL) Tj ET
+0.75 0.80 0.84 RG 0.5 w 38 584 m 754 584 l S
+0.12 0.25 0.38 rg 38.00 553.20 179.00 14.80 re f
+1.000 1.000 1.000 rg BT /F2 7.20 Tf 41.00 557.80 Td (Requirement ID) Tj ET
+0.12 0.25 0.38 rg 217.00 553.20 179.00 14.80 re f
+1.000 1.000 1.000 rg BT /F2 7.20 Tf 220.00 557.80 Td (Requirement Description) Tj ET
+0.12 0.25 0.38 rg 396.00 553.20 179.00 14.80 re f
+1.000 1.000 1.000 rg BT /F2 7.20 Tf 399.00 557.80 Td (Test Case IDs) Tj ET
+0.12 0.25 0.38 rg 575.00 553.20 179.00 14.80 re f
+1.000 1.000 1.000 rg BT /F2 7.20 Tf 578.00 557.80 Td (Verification Method) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 538.40 179.00 14.80 re S
+0.120 0.160 0.200 rg BT /F1 7.20 Tf 41.00 543.00 Td (FR-6) Tj ET
+0.62 0.69 0.75 RG 0.35 w 217.00 538.40 179.00 14.80 re S
+0.120 0.160 0.200 rg BT /F1 7.20 Tf 220.00 543.00 Td (Dean Approver Attribution & PNG Signature) Tj ET
+0.62 0.69 0.75 RG 0.35 w 396.00 538.40 179.00 14.80 re S
+0.120 0.160 0.200 rg BT /F1 7.20 Tf 399.00 543.00 Td (DEAN-004, DEAN-005, UI-006) Tj ET
+0.62 0.69 0.75 RG 0.35 w 575.00 538.40 179.00 14.80 re S
+0.120 0.160 0.200 rg BT /F1 7.20 Tf 578.00 543.00 Td (Integration + UI) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 523.60 179.00 14.80 re S
+0.120 0.160 0.200 rg BT /F1 7.20 Tf 41.00 528.20 Td (FR-7) Tj ET
+0.62 0.69 0.75 RG 0.35 w 217.00 523.60 179.00 14.80 re S
+0.120 0.160 0.200 rg BT /F1 7.20 Tf 220.00 528.20 Td (Finance OTP Disbursement & Reconciliation) Tj ET
+0.62 0.69 0.75 RG 0.35 w 396.00 523.60 179.00 14.80 re S
+0.120 0.160 0.200 rg BT /F1 7.20 Tf 399.00 528.20 Td (FIN-001, FIN-002, FIN-003, FIN-004, PROP-006) Tj ET
+0.62 0.69 0.75 RG 0.35 w 575.00 523.60 179.00 14.80 re S
+0.120 0.160 0.200 rg BT /F1 7.20 Tf 578.00 528.20 Td (Automated Integration \(PortalTest\)) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 508.80 179.00 14.80 re S
+0.120 0.160 0.200 rg BT /F1 7.20 Tf 41.00 513.40 Td (FR-8) Tj ET
+0.62 0.69 0.75 RG 0.35 w 217.00 508.80 179.00 14.80 re S
+0.120 0.160 0.200 rg BT /F1 7.20 Tf 220.00 513.40 Td (Dark Mode, Dossier Modal & Responsiveness) Tj ET
+0.62 0.69 0.75 RG 0.35 w 396.00 508.80 179.00 14.80 re S
+0.120 0.160 0.200 rg BT /F1 7.20 Tf 399.00 513.40 Td (UI-001, UI-005, UI-007) Tj ET
+0.62 0.69 0.75 RG 0.35 w 575.00 508.80 179.00 14.80 re S
+0.120 0.160 0.200 rg BT /F1 7.20 Tf 578.00 513.40 Td (Manual UI / Accessibility) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 494.00 179.00 14.80 re S
+0.120 0.160 0.200 rg BT /F1 7.20 Tf 41.00 498.60 Td (FR-9) Tj ET
+0.62 0.69 0.75 RG 0.35 w 217.00 494.00 179.00 14.80 re S
+0.120 0.160 0.200 rg BT /F1 7.20 Tf 220.00 498.60 Td (PostgreSQL/Flyway & Actuator Health) Tj ET
+0.62 0.69 0.75 RG 0.35 w 396.00 494.00 179.00 14.80 re S
+0.120 0.160 0.200 rg BT /F1 7.20 Tf 399.00 498.60 Td (SYS-001, SYS-002, SYS-003, SYS-004) Tj ET
+0.62 0.69 0.75 RG 0.35 w 575.00 494.00 179.00 14.80 re S
+0.120 0.160 0.200 rg BT /F1 7.20 Tf 578.00 498.60 Td (Automated Integration + Smoke Test) Tj ET
+0.100 0.280 0.420 rg BT /F2 14.00 Tf 38.00 469.00 Td (12. Missing Requirements, Ambiguities & Assumptions) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 452.00 Td (- Self-Registered Student Club Assignment \(To Confirm\): Newly approved students have no ClubOfficer assignment by default; an Admin/DB assignment is currently required) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 442.00 Td (  before a new student can submit a grant proposal for a club.) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 430.00 Td (- Venue Normalization \(Assumption\): Venue collision checks \(venue, eventDate\) via exact string match; minor spelling variations \(e.g., "Main Hall" vs "main hall"\) are) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 420.00 Td (  treated as distinct unless normalized server-side.) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 408.00 Td (- Password Reset Flow \(Missing Requirement\): No self-service "Forgot Password" reset flow is implemented in the current MVP; password resets require administrative DB) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 398.00 Td (  update.) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 386.00 Td (- Angular Migration Cutover \(In Progress\): frontend/ contains the Angular 20 migration awaiting npm install && npm run build in an online environment to replace the current) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 376.00 Td (  Vanilla files in src/main/resources/static/.) Tj ET
+0.100 0.280 0.420 rg BT /F2 14.00 Tf 38.00 356.00 Td (13. Suggested Automation Candidates & Execution Strategy) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 339.00 Td (- Tier 1 \(Backend Integration & Security\): Expand PortalTest.java \(MockMvc\) to cover DEAN-002 \(escrow delta\), DEAN-005 \(PNG signature validation\), and AUTH-010 \(rate limit) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 329.00 Td (  429\).) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 317.00 Td (- Tier 2 \(Angular Unit Specs\): Run ng test --watch=false in frontend/ covering AuthService, ThemeService, GrantWizardComponent 50-word validator, and csrfInterceptor.) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 305.00 Td (- Tier 3 \(E2E Browser Suite\): Use Playwright \(npx playwright test\) for E2E Scenarios 1-3 across Chrome and mobile \(375x667\) viewports in Light and Dark modes.) Tj ET
+0.120 0.160 0.200 rg BT /F1 8.10 Tf 46.00 293.00 Td (- Execution Order: mvn test -> node --check / npm test -> mvn package -DskipTests -> E2E smoke test against prod profile.) Tj ET
+0.100 0.280 0.420 rg BT /F2 14.00 Tf 38.00 273.00 Td (14. Test Coverage and Execution Summary) Tj ET
+0.12 0.25 0.38 rg 38.00 252.20 116.35 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 41.00 256.80 Td (Domain Module) Tj ET
+0.12 0.25 0.38 rg 154.35 252.20 143.20 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 157.35 256.80 Td (Total Test Cases) Tj ET
+0.12 0.25 0.38 rg 297.55 252.20 71.60 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 300.55 256.80 Td (Positive) Tj ET
+0.12 0.25 0.38 rg 369.15 252.20 170.05 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 372.15 256.80 Td (Negative / Boundary) Tj ET
+0.12 0.25 0.38 rg 539.20 252.20 71.60 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 542.20 256.80 Td (Security) Tj ET
+0.12 0.25 0.38 rg 610.80 252.20 71.60 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 613.80 256.80 Td (API / UI) Tj ET
+0.12 0.25 0.38 rg 682.40 252.20 71.60 13.80 re f
+1.000 1.000 1.000 rg BT /F2 6.20 Tf 685.40 256.80 Td (Status) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 230.60 116.35 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 243.00 Td (Authentication & RBAC \(AUTH\)) Tj ET
+0.62 0.69 0.75 RG 0.35 w 154.35 230.60 143.20 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 157.35 243.00 Td (11) Tj ET
+0.62 0.69 0.75 RG 0.35 w 297.55 230.60 71.60 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 300.55 243.00 Td (3) Tj ET
+0.62 0.69 0.75 RG 0.35 w 369.15 230.60 170.05 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 372.15 243.00 Td (3) Tj ET
+0.62 0.69 0.75 RG 0.35 w 539.20 230.60 71.60 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 542.20 243.00 Td (5) Tj ET
+0.62 0.69 0.75 RG 0.35 w 610.80 230.60 71.60 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 613.80 243.00 Td (0) Tj ET
+0.62 0.69 0.75 RG 0.35 w 682.40 230.60 71.60 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 685.40 243.00 Td (Documented \(8 covered) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 685.40 235.20 Td (in PortalTest\)) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 216.80 116.35 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 221.40 Td (User Management \(USER\)) Tj ET
+0.62 0.69 0.75 RG 0.35 w 154.35 216.80 143.20 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 157.35 221.40 Td (4) Tj ET
+0.62 0.69 0.75 RG 0.35 w 297.55 216.80 71.60 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 300.55 221.40 Td (3) Tj ET
+0.62 0.69 0.75 RG 0.35 w 369.15 216.80 170.05 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 372.15 221.40 Td (1) Tj ET
+0.62 0.69 0.75 RG 0.35 w 539.20 216.80 71.60 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 542.20 221.40 Td (0) Tj ET
+0.62 0.69 0.75 RG 0.35 w 610.80 216.80 71.60 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 613.80 221.40 Td (0) Tj ET
+0.62 0.69 0.75 RG 0.35 w 682.40 216.80 71.60 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 685.40 221.40 Td (Documented) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 203.00 116.35 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 207.60 Td (Proposals & Locks \(PROP\)) Tj ET
+0.62 0.69 0.75 RG 0.35 w 154.35 203.00 143.20 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 157.35 207.60 Td (6) Tj ET
+0.62 0.69 0.75 RG 0.35 w 297.55 203.00 71.60 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 300.55 207.60 Td (1) Tj ET
+0.62 0.69 0.75 RG 0.35 w 369.15 203.00 170.05 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 372.15 207.60 Td (2) Tj ET
+0.62 0.69 0.75 RG 0.35 w 539.20 203.00 71.60 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 542.20 207.60 Td (3) Tj ET
+0.62 0.69 0.75 RG 0.35 w 610.80 203.00 71.60 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 613.80 207.60 Td (0) Tj ET
+0.62 0.69 0.75 RG 0.35 w 682.40 203.00 71.60 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 685.40 207.60 Td (Documented) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 189.20 116.35 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 193.80 Td (Dean Escrow & Signatures \(DEAN\)) Tj ET
+0.62 0.69 0.75 RG 0.35 w 154.35 189.20 143.20 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 157.35 193.80 Td (6) Tj ET
+0.62 0.69 0.75 RG 0.35 w 297.55 189.20 71.60 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 300.55 193.80 Td (3) Tj ET
+0.62 0.69 0.75 RG 0.35 w 369.15 189.20 170.05 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 372.15 193.80 Td (2) Tj ET
+0.62 0.69 0.75 RG 0.35 w 539.20 189.20 71.60 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 542.20 193.80 Td (1) Tj ET
+0.62 0.69 0.75 RG 0.35 w 610.80 189.20 71.60 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 613.80 193.80 Td (0) Tj ET
+0.62 0.69 0.75 RG 0.35 w 682.40 189.20 71.60 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 685.40 193.80 Td (Documented) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 175.40 116.35 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 180.00 Td (Finance & Reconciliation \(FIN\)) Tj ET
+0.62 0.69 0.75 RG 0.35 w 154.35 175.40 143.20 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 157.35 180.00 Td (4) Tj ET
+0.62 0.69 0.75 RG 0.35 w 297.55 175.40 71.60 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 300.55 180.00 Td (2) Tj ET
+0.62 0.69 0.75 RG 0.35 w 369.15 175.40 170.05 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 372.15 180.00 Td (0) Tj ET
+0.62 0.69 0.75 RG 0.35 w 539.20 175.40 71.60 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 542.20 180.00 Td (2) Tj ET
+0.62 0.69 0.75 RG 0.35 w 610.80 175.40 71.60 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 613.80 180.00 Td (0) Tj ET
+0.62 0.69 0.75 RG 0.35 w 682.40 175.40 71.60 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 685.40 180.00 Td (Documented) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 161.60 116.35 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 166.20 Td (System, Flyway & Backups \(SYS\)) Tj ET
+0.62 0.69 0.75 RG 0.35 w 154.35 161.60 143.20 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 157.35 166.20 Td (4) Tj ET
+0.62 0.69 0.75 RG 0.35 w 297.55 161.60 71.60 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 300.55 166.20 Td (2) Tj ET
+0.62 0.69 0.75 RG 0.35 w 369.15 161.60 170.05 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 372.15 166.20 Td (0) Tj ET
+0.62 0.69 0.75 RG 0.35 w 539.20 161.60 71.60 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 542.20 166.20 Td (1) Tj ET
+0.62 0.69 0.75 RG 0.35 w 610.80 161.60 71.60 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 613.80 166.20 Td (1) Tj ET
+0.62 0.69 0.75 RG 0.35 w 682.40 161.60 71.60 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 685.40 166.20 Td (Documented) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 147.80 116.35 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 152.40 Td (Frontend UI & Experience \(UI\)) Tj ET
+0.62 0.69 0.75 RG 0.35 w 154.35 147.80 143.20 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 157.35 152.40 Td (7) Tj ET
+0.62 0.69 0.75 RG 0.35 w 297.55 147.80 71.60 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 300.55 152.40 Td (0) Tj ET
+0.62 0.69 0.75 RG 0.35 w 369.15 147.80 170.05 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 372.15 152.40 Td (1) Tj ET
+0.62 0.69 0.75 RG 0.35 w 539.20 147.80 71.60 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 542.20 152.40 Td (0) Tj ET
+0.62 0.69 0.75 RG 0.35 w 610.80 147.80 71.60 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 613.80 152.40 Td (6) Tj ET
+0.62 0.69 0.75 RG 0.35 w 682.40 147.80 71.60 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 685.40 152.40 Td (Documented) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 134.00 116.35 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 138.60 Td (REST API Direct Checks \(API\)) Tj ET
+0.62 0.69 0.75 RG 0.35 w 154.35 134.00 143.20 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 157.35 138.60 Td (15) Tj ET
+0.62 0.69 0.75 RG 0.35 w 297.55 134.00 71.60 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 300.55 138.60 Td (14) Tj ET
+0.62 0.69 0.75 RG 0.35 w 369.15 134.00 170.05 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 372.15 138.60 Td (1) Tj ET
+0.62 0.69 0.75 RG 0.35 w 539.20 134.00 71.60 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 542.20 138.60 Td (0) Tj ET
+0.62 0.69 0.75 RG 0.35 w 610.80 134.00 71.60 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 613.80 138.60 Td (0) Tj ET
+0.62 0.69 0.75 RG 0.35 w 682.40 134.00 71.60 13.80 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 685.40 138.60 Td (Documented) Tj ET
+0.62 0.69 0.75 RG 0.35 w 38.00 112.40 116.35 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 41.00 124.80 Td (TOTAL) Tj ET
+0.62 0.69 0.75 RG 0.35 w 154.35 112.40 143.20 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 157.35 124.80 Td (57) Tj ET
+0.62 0.69 0.75 RG 0.35 w 297.55 112.40 71.60 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 300.55 124.80 Td (28) Tj ET
+0.62 0.69 0.75 RG 0.35 w 369.15 112.40 170.05 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 372.15 124.80 Td (10) Tj ET
+0.62 0.69 0.75 RG 0.35 w 539.20 112.40 71.60 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 542.20 124.80 Td (12) Tj ET
+0.62 0.69 0.75 RG 0.35 w 610.80 112.40 71.60 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 613.80 124.80 Td (7) Tj ET
+0.62 0.69 0.75 RG 0.35 w 682.40 112.40 71.60 21.60 re S
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 685.40 124.80 Td (100% Mapped to) Tj ET
+0.120 0.160 0.200 rg BT /F1 6.20 Tf 685.40 117.00 Td (Codebase) Tj ET
+0.42 0.48 0.53 rg BT /F1 7 Tf 710 17 Td (Page 9 of 9) Tj ET
+endstream
+endobj
+22 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 792 612] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 21 0 R >>
+endobj
+xref
+0 23
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000176 00000 n 
+0000000273 00000 n 
+0000000375 00000 n 
+0000005372 00000 n 
+0000005508 00000 n 
+0000012685 00000 n 
+0000012821 00000 n 
+0000027763 00000 n 
+0000027900 00000 n 
+0000048368 00000 n 
+0000048506 00000 n 
+0000069087 00000 n 
+0000069225 00000 n 
+0000089016 00000 n 
+0000089154 00000 n 
+0000110854 00000 n 
+0000110992 00000 n 
+0000119103 00000 n 
+0000119241 00000 n 
+0000133778 00000 n 
+trailer
+<< /Size 23 /Root 1 0 R >>
+startxref
+133916
+%%EOF

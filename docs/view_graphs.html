@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Club-Ledger: Interactive Project Diagrams Viewer</title>
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+  <style>
+    :root {
+      --bg: #F8FAF7;
+      --surface: #FFFFFF;
+      --border: #DCE6DE;
+      --text: #001E2B;
+      --muted: #5C6C75;
+      --accent: #00684A;
+      --navy: #0F2D4A;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font: 15px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); padding: 24px; }
+    .container { max-width: 1220px; margin: 0 auto; }
+    header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; padding-bottom: 14px; border-bottom: 1.5px solid var(--border); }
+    h1 { font-size: 1.55rem; color: var(--navy); }
+    .subtitle { font-size: 0.88rem; color: var(--muted); }
+    .tab-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+    .tab-btn { padding: 8px 14px; border-radius: 8px; border: 1.5px solid var(--border); background: var(--surface); color: var(--text); font-weight: 600; font-size: 0.85rem; cursor: pointer; }
+    .tab-btn.active { background: var(--navy); color: #FFFFFF; border-color: var(--navy); }
+    .panel { display: none; background: var(--surface); border: 1.5px solid var(--border); border-radius: 12px; padding: 24px; box-shadow: 0 4px 16px rgba(0,30,43,0.05); }
+    .panel.active { display: block; }
+    .panel h2 { font-size: 1.2rem; color: var(--accent); margin-bottom: 6px; }
+    .panel p.note { font-size: 0.86rem; color: var(--muted); margin-bottom: 18px; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.88rem; margin-top: 10px; }
+    th, td { padding: 10px 12px; border: 1px solid var(--border); text-align: left; }
+    th { background: var(--navy); color: #FFF; }
+    .gantt-bar { height: 22px; border-radius: 6px; color: #FFF; font-size: 0.76rem; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin: 14px 0; }
+    .kpi-box { background: #F1F5EE; border: 1px solid var(--border); border-radius: 10px; padding: 14px; }
+    .kpi-box strong { display: block; font-size: 1.25rem; color: var(--accent); }
+    .source-link { display: inline-block; margin-top: 14px; font-size: 0.82rem; color: var(--accent); font-weight: 600; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>Club-Ledger: Interactive Architecture &amp; Planning Diagrams</h1>
+        <p class="subtitle">Rendered directly in browser alongside editable Draw.io XML files in <code>docs/sources/</code></p>
+      </div>
+      <a href="./README.md" style="font-size:0.86rem; font-weight:600; color:var(--accent);">Docs Index</a>
+    </header>
+
+    <div class="tab-bar">
+      <button class="tab-btn active" onclick="showTab('er', this)">1. ER Diagram (Chen)</button>
+      <button class="tab-btn" onclick="showTab('seq', this)">2. Sequence Diagram</button>
+      <button class="tab-btn" onclick="showTab('wbs', this)">3. WBS (37 Days)</button>
+      <button class="tab-btn" onclick="showTab('gantt', this)">4. 10-Week Gantt</button>
+      <button class="tab-btn" onclick="showTab('pert', this)">5. PERT Network</button>
+      <button class="tab-btn" onclick="showTab('cocomo', this)">6. COCOMO &amp; Object Points</button>
+    </div>
+
+    <div id="tab-er" class="panel active">
+      <h2>Entity-Relationship Diagram (Chen Entities &amp; Cardinalities)</h2>
+      <p class="note">Models the 7 core entities (Student, Club, ClubOfficer, SemesterBudgetPool, EventGrantProposal, BudgetItem, StaffAccount). Source: <code>docs/sources/ClubLedger_ER_Diagram_Chen.drawio</code></p>
+      <div class="mermaid">
+erDiagram
+  STUDENT ||--o{ CLUB_OFFICER : holds_office
+  CLUB ||--o{ CLUB_OFFICER : managed_by
+  STUDENT ||--o{ EVENT_GRANT_PROPOSAL : submits
+  CLUB ||--o{ EVENT_GRANT_PROPOSAL : hosts
+  EVENT_GRANT_PROPOSAL ||--|{ BUDGET_ITEM : contains
+  SEMESTER_BUDGET_POOL ||--o{ EVENT_GRANT_PROPOSAL : funds
+  STAFF_ACCOUNT ||--o{ EVENT_GRANT_PROPOSAL : adjudicates
+  STAFF_ACCOUNT ||--o{ STUDENT : approves_user
+      </div>
+      <a class="source-link" href="./sources/ClubLedger_ER_Diagram_Chen.drawio">Open Draw.io XML Source</a>
+    </div>
+
+    <div id="tab-seq" class="panel">
+      <h2>End-to-End Sequence Diagram</h2>
+      <p class="note">Traces registration approval, 6-step proposal submission, Dean adjustment/signature, escrow lock, Finance OTP release, and 14-day reconciliation.</p>
+      <div class="mermaid">
+sequenceDiagram
+  actor S as Club Executive
+  participant UI as Web / Angular UI
+  participant API as Spring Security + PortalApi
+  participant DB as PostgreSQL / H2
+  actor D as Dean / Admin
+  actor F as Finance Desk
+
+  S->>API: POST /api/register (PENDING)
+  D->>API: POST /api/dean/users/{id}/approve (APPROVED)
+  S->>UI: Complete 6-Step Wizard (50-word checks)
+  UI->>API: POST /api/proposals (X-CSRF-TOKEN)
+  API->>DB: Check ClubOfficer, Venue Lock & 14d Delinquency
+  DB-->>UI: 201 Created (SUBMITTED)
+  D->>API: POST /api/dean/proposals/{id}/approve (Amount + PNG Signature)
+  API->>DB: PESSIMISTIC_WRITE Escrow Lock + Gen 6-Digit OTP
+  DB-->>S: 200 OK (APPROVED + OTP visible to submitter)
+  S->>F: Present Roll # + 6-Digit OTP
+  F->>API: POST /api/finance/disbursements/{id}/release
+  API->>DB: Move committed -> disbursed (DISBURSED)
+  S->>API: POST /api/proposals/{id}/reconcile (RECONCILED)
+      </div>
+      <a class="source-link" href="./sources/ClubLedger_Sequence_Diagram.drawio">Open Draw.io XML Source</a>
+    </div>
+
+    <div id="tab-wbs" class="panel">
+      <h2>Work Breakdown Structure (6 Work Packages, 37 Working Days)</h2>
+      <p class="note">Source: <code>docs/sources/ClubLedger_WBS.drawio</code></p>
+      <div class="mermaid">
+flowchart TD
+  W0["Club-Ledger Portal (37 Working Days)"]
+  W1["1.0 Planning & SRS (5d)"]
+  W2["2.0 Backend & Security (8d)"]
+  W3["3.0 Grants & Escrow Core (8d)"]
+  W4["4.0 Frontend & UX Polish (7d)"]
+  W5["5.0 Angular 20 Migration (5d)"]
+  W6["6.0 QA & Cloud Deploy (4d)"]
+  W0 --> W1 & W2 & W3 & W4 & W5 & W6
+  W1 --> W1a["1.1 Loophole Audit | 1.2 IEEE-830 SRS | 1.3 PERT & COCOMO"]
+  W2 --> W2a["2.1 7 Entities & Flyway | 2.2 CSRF & RateLimit | 2.3 Admin Approval"]
+  W3 --> W3a["3.1 Venue Lock | 3.2 Pessimistic Escrow | 3.3 OTP & Reconciliation"]
+  W4 --> W4a["4.1 Landing & Login | 4.2 6-Step Wizard | 4.3 Dark Mode & Signature Pad"]
+  W5 --> W5a["5.1 Proxy & Services | 5.2 Standalone Components | 5.3 Parity Check"]
+  W6 --> W6a["6.1 MockMvc & Test Spec | 6.2 Supabase DB | 6.3 Render + Vercel"]
+      </div>
+      <a class="source-link" href="./sources/ClubLedger_WBS.drawio">Open Draw.io XML Source</a>
+    </div>
+
+    <div id="tab-gantt" class="panel">
+      <h2>10-Week Project Gantt Chart</h2>
+      <p class="note">Source: <code>docs/sources/ClubLedger_Gantt_Chart.drawio</code></p>
+      <table>
+        <thead>
+          <tr><th>Work Package / Activity (Owner)</th><th>W1-W2</th><th>W3-W4</th><th>W5-W6</th><th>W7-W8</th><th>W9-W10</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>1. Requirements, SRS &amp; ER Modeling (Lead)</td><td><div class="gantt-bar" style="background:#3B82F6;">W1-W2</div></td><td></td><td></td><td></td><td></td></tr>
+          <tr><td>2. Spring Boot Entities, Flyway &amp; H2/Postgres (Backend)</td><td></td><td><div class="gantt-bar" style="background:#10B981;">W2-W4</div></td><td></td><td></td><td></td></tr>
+          <tr><td>3. Security, CSRF, RateLimit &amp; Admin Approval (Backend)</td><td></td><td><div class="gantt-bar" style="background:#10B981;">W3-W5</div></td><td></td><td></td><td></td></tr>
+          <tr><td>4. Proposal Locks, Escrow &amp; OTP Disbursement (Backend)</td><td></td><td></td><td><div class="gantt-bar" style="background:#059669;">W4-W6</div></td><td></td><td></td></tr>
+          <tr><td>5. 6-Step Wizard, 50-Word Gate &amp; Signature Pad (Frontend)</td><td></td><td></td><td><div class="gantt-bar" style="background:#F59E0B;">W5-W7</div></td><td></td><td></td></tr>
+          <tr><td>6. Landing Page, Separate Login &amp; Dark Mode (Frontend)</td><td></td><td></td><td></td><td><div class="gantt-bar" style="background:#F59E0B;">W6-W8</div></td><td></td></tr>
+          <tr><td>7. Angular 20 Standalone Migration (Frontend)</td><td></td><td></td><td></td><td><div class="gantt-bar" style="background:#8B5CF6;">W7-W9</div></td><td></td></tr>
+          <tr><td>8. JUnit/MockMvc Tests &amp; Test Case Spec (QA)</td><td></td><td></td><td></td><td><div class="gantt-bar" style="background:#EC4899;">W8-W9</div></td><td></td></tr>
+          <tr><td>9. Supabase, Render &amp; Vercel Deployment (DevOps)</td><td></td><td></td><td></td><td></td><td><div class="gantt-bar" style="background:#EF4444;">W9-W10</div></td></tr>
+        </tbody>
+      </table>
+      <a class="source-link" href="./sources/ClubLedger_Gantt_Chart.drawio">Open Draw.io XML Source</a>
+    </div>
+
+    <div id="tab-pert" class="panel">
+      <h2>PERT Network Diagram (Critical Path = 10.0 Weeks, SD = 0.9 Weeks)</h2>
+      <p class="note">Critical path highlighted in red: <code>A -> B -> C -> E -> F -> H -> I -> K</code>. Source: <code>docs/sources/ClubLedger_PERT_Network.drawio</code></p>
+      <div class="mermaid">
+flowchart LR
+  A["A: SRS & Audit (1.0w)"] ==> B["B: Schema & Flyway (1.2w)"]
+  B ==> C["C: Auth & Admin Gate (1.5w)"]
+  B --> D["D: Landing & UI (1.0w)"]
+  C ==> E["E: Escrow & Locks (1.8w)"]
+  C --> G["G: Finance OTP (1.0w)"]
+  D --> F["F: Wizard & Signature (1.5w)"]
+  E ==> F
+  F ==> H["H: Angular 20 (1.3w)"]
+  G --> H
+  H ==> I["I: QA & Spec (1.0w)"]
+  I ==> K["K: Cloud Deploy (0.7w)"]
+  style A fill:#FEE2E2,stroke:#DC2626,stroke-width:2px
+  style B fill:#FEE2E2,stroke:#DC2626,stroke-width:2px
+  style C fill:#FEE2E2,stroke:#DC2626,stroke-width:2px
+  style E fill:#FEE2E2,stroke:#DC2626,stroke-width:2px
+  style F fill:#FEE2E2,stroke:#DC2626,stroke-width:2px
+  style H fill:#FEE2E2,stroke:#DC2626,stroke-width:2px
+  style I fill:#FEE2E2,stroke:#DC2626,stroke-width:2px
+  style K fill:#FEE2E2,stroke:#DC2626,stroke-width:2px
+      </div>
+      <a class="source-link" href="./sources/ClubLedger_PERT_Network.drawio">Open Draw.io XML Source</a>
+    </div>
+
+    <div id="tab-cocomo" class="panel">
+      <h2>COCOMO Basic/Intermediate &amp; COCOMO II Object Points</h2>
+      <p class="note">Calculated from Club-Ledger's measured codebase (4.2 effective KLOC; 23 functional objects = 169 Object Points).</p>
+      <div class="kpi-grid">
+        <div class="kpi-box"><span>Basic/Intermediate COCOMO</span><strong>19.17 Person-Months</strong><span>4.2 KLOC, Semi-Detached (EAF=1.28), TDEV = 7.03 Months</span></div>
+        <div class="kpi-box"><span>COCOMO II Object Points</span><strong>11.05 Person-Months</strong><span>169 OP, 15% Reuse (143.65 NOP), PROD = 13 (~3.7 mo for 3 devs)</span></div>
+        <div class="kpi-box"><span>Object Inventory Breakdown</span><strong>23 Objects (169 OP)</strong><span>6 Screens (14 OP), 3 Reports (15 OP), 14 3GL Services (140 OP)</span></div>
+      </div>
+      <a class="source-link" href="./sources/ClubLedger_Planning_Diagrams_Master.drawio">Open Master Planning Draw.io XML</a>
+    </div>
+  </div>
+
+  <script>
+    mermaid.initialize({ startOnLoad: true, theme: 'default' });
+    function showTab(id, btn) {
+      document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      document.getElementById('tab-' + id).classList.add('active');
+      btn.classList.add('active');
+    }
+  </script>
+</body>
+</html>

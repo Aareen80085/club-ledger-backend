@@ -1,0 +1,605 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign In: club-ledger</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <style>
+    :root {
+      --bg-canvas: #F8FAF7;
+      --bg-surface: #FFFFFF;
+      --bg-subtle: #F1F5EE;
+      --brand-forest-green: #00684A;
+      --brand-deep-pine: #023430;
+      --brand-spring-green: #00ED64;
+      --brand-spring-hover: #00D75B;
+      --brand-dean-navy: #0F2D4A;
+      --brand-finance-amber: #B45309;
+      --border-subtle: #DCE6DE;
+      --border-accent: #B8E2C8;
+      --text-primary: #001E2B;
+      --text-secondary: #3D4F58;
+      --text-muted: #5C6C75;
+      --shadow-card: 0 4px 16px rgba(0, 30, 43, 0.06);
+      --shadow-floating: 0 12px 32px rgba(0, 30, 43, 0.08);
+      --font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-mono: ui-monospace, "JetBrains Mono", Menlo, Monaco, monospace;
+    }
+
+    [data-theme="dark"] {
+      --bg-canvas: #0B0F14;
+      --bg-surface: #131922;
+      --bg-subtle: #1A222D;
+      --brand-forest-green: #34D399;
+      --brand-deep-pine: #059669;
+      --brand-spring-green: #10B981;
+      --brand-spring-hover: #34D399;
+      --brand-dean-navy: #60A5FA;
+      --brand-finance-amber: #FBBF24;
+      --border-subtle: #242F3D;
+      --border-accent: #1E4D3B;
+      --text-primary: #F1F5F9;
+      --text-secondary: #94A3B8;
+      --text-muted: #64748B;
+      --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.45);
+      --shadow-floating: 0 12px 36px rgba(0, 0, 0, 0.65);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font: 15px/1.6 var(--font-body);
+      color: var(--text-primary);
+      background-color: var(--bg-canvas);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .top-nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--bg-canvas);
+      border-bottom: 1px solid var(--border-subtle);
+      padding: 0 24px;
+      height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    [data-theme="dark"] .top-nav {
+      background: rgba(11, 15, 20, 0.88);
+      backdrop-filter: blur(12px);
+    }
+
+    .brand-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 1.1rem;
+      color: var(--brand-forest-green);
+      text-decoration: none;
+    }
+    .brand-icon {
+      width: 32px;
+      height: 32px;
+      background: var(--brand-spring-green);
+      border: 1.5px solid var(--text-primary);
+      border-radius: 6px;
+      display: inline-grid;
+      place-items: center;
+      font-size: 15px;
+      color: #03150E;
+    }
+    [data-theme="dark"] .brand-icon {
+      border-color: #34D399;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .auth-main {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 36px 20px 64px;
+    }
+
+    .auth-wrapper {
+      width: 100%;
+      max-width: 540px;
+      animation: fadeInUp 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(12px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .auth-heading {
+      text-align: center;
+      margin-bottom: 22px;
+    }
+    .auth-heading h1 {
+      font-size: 1.95rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 6px;
+    }
+    .auth-heading p {
+      color: var(--text-secondary);
+      font-size: 0.96rem;
+    }
+
+    .auth-tab-bar {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-bottom: 20px;
+      background: var(--bg-subtle);
+      padding: 6px;
+      border-radius: 10px;
+      border: 1px solid var(--border-subtle);
+    }
+    .auth-tab {
+      background: transparent;
+      border: none;
+      padding: 10px 8px;
+      font: inherit;
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      border-radius: 8px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: all 0.15s ease;
+    }
+    .auth-tab:hover { color: var(--text-primary); }
+    .auth-tab.active {
+      background: var(--bg-surface);
+      color: var(--text-primary);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    }
+    [data-theme="dark"] .auth-tab.active {
+      background: #1E2733;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+    }
+
+    .demo-accounts-box {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-accent);
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin-bottom: 18px;
+      font-size: 0.86rem;
+      color: var(--text-secondary);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    [data-theme="dark"] .demo-accounts-box {
+      background: #161E29;
+      border-color: #263345;
+    }
+
+    .card {
+      background: var(--bg-surface);
+      border: 1.5px solid var(--border-subtle);
+      border-radius: 14px;
+      padding: 24px;
+      box-shadow: var(--shadow-card);
+    }
+    .card-header {
+      margin-bottom: 18px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+    .card-title {
+      font-size: 1.12rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--text-primary);
+    }
+
+    .form-group { display: grid; gap: 14px; }
+    .input-field { display: flex; flex-direction: column; gap: 6px; }
+    .input-field label { font-size: 0.86rem; font-weight: 600; color: var(--text-primary); }
+    input {
+      font: inherit;
+      padding: 10px 13px;
+      border-radius: 8px;
+      border: 1.5px solid var(--border-subtle);
+      background: var(--bg-surface);
+      color: var(--text-primary);
+      outline: none;
+      width: 100%;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+    [data-theme="dark"] input {
+      background: #0E131A;
+    }
+    input:focus {
+      border-color: var(--brand-forest-green);
+      box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.15);
+    }
+
+    .btn {
+      font: inherit;
+      font-weight: 600;
+      padding: 10px 18px;
+      border-radius: 8px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      text-decoration: none;
+      border: none;
+      transition: all 0.15s ease;
+    }
+    .btn-primary {
+      background: var(--brand-spring-green);
+      color: #03150E;
+      border: 1.5px solid var(--text-primary);
+    }
+    .btn-primary:hover { background: var(--brand-spring-hover); transform: translateY(-1px); }
+    [data-theme="dark"] .btn-primary { border-color: #34D399; }
+
+    .btn-secondary {
+      background: var(--brand-forest-green);
+      color: #FFFFFF;
+    }
+    [data-theme="dark"] .btn-secondary { background: #059669; }
+    .btn-secondary:hover { opacity: 0.92; }
+
+    .btn-dean {
+      background: var(--brand-dean-navy);
+      color: #FFFFFF;
+    }
+    [data-theme="dark"] .btn-dean { background: #1D4ED8; }
+    .btn-dean:hover { opacity: 0.92; transform: translateY(-1px); }
+
+    .btn-finance {
+      background: var(--brand-finance-amber);
+      color: #FFFFFF;
+    }
+    [data-theme="dark"] .btn-finance { background: #B45309; }
+    .btn-finance:hover { opacity: 0.92; transform: translateY(-1px); }
+
+    .btn-outline {
+      background: var(--bg-surface);
+      border: 1.5px solid var(--border-subtle);
+      color: var(--text-primary);
+    }
+    [data-theme="dark"] .btn-outline { background: #1A222D; border-color: #2D3B4E; }
+    .btn-outline:hover { background: var(--bg-subtle); }
+
+    #status {
+      min-height: 20px;
+      margin-bottom: 14px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: #9E2A2B;
+    }
+    #status:not(:empty) {
+      padding: 10px 14px;
+      background: #FFF1E6;
+      border: 1px solid #F3C6A5;
+      border-radius: 8px;
+    }
+    #status.success {
+      background: #DCFCE7;
+      border: 1px solid #86EFAC;
+      color: #15803D;
+    }
+    [data-theme="dark"] #status:not(:empty) {
+      background: rgba(248, 113, 113, 0.12);
+      border-color: rgba(248, 113, 113, 0.35);
+      color: #FCA5A5;
+    }
+    [data-theme="dark"] #status.success {
+      background: rgba(16, 185, 129, 0.14);
+      border-color: rgba(52, 211, 153, 0.35);
+      color: #34D399;
+    }
+  </style>
+</head>
+<body>
+  <header class="top-nav">
+    <a href="/" class="brand-logo">
+      <span class="brand-icon"><i class="fa-solid fa-coins"></i></span>
+      <span>club-ledger</span>
+    </a>
+    <div class="nav-actions">
+      <button id="themeToggleBtn" type="button" class="btn btn-outline" style="padding:6px 12px; font-size:0.85rem; border-radius:20px;">
+        <i class="fa-solid fa-moon"></i> <span>Dark</span>
+      </button>
+      <a href="/" class="btn btn-outline" style="padding:6px 14px; font-size:0.85rem;">
+        <i class="fa-solid fa-arrow-left"></i> Back to Home
+      </a>
+    </div>
+  </header>
+
+  <main class="auth-main">
+    <div class="auth-wrapper">
+      <div class="auth-heading">
+        <h1 id="authHeaderTitle">Student Club Grants</h1>
+        <p id="authHeaderSub">Club executive grant application and event budget governance</p>
+      </div>
+
+      <div id="status" role="status"></div>
+
+      <!-- 3-Role Tab Switcher -->
+      <div class="auth-tab-bar">
+        <button id="tabStudent" class="auth-tab active" data-role="student" type="button">
+          <i class="fa-solid fa-graduation-cap"></i> Club Executive
+        </button>
+        <button id="tabDean" class="auth-tab" data-role="dean" type="button">
+          <i class="fa-solid fa-building-columns"></i> Dean (Student Affairs)
+        </button>
+        <button id="tabFinance" class="auth-tab" data-role="finance" type="button">
+          <i class="fa-solid fa-receipt"></i> Finance Desk
+        </button>
+      </div>
+
+      <!-- 1. Club Executive Form -->
+      <div id="studentAuthBox">
+        <div class="demo-accounts-box">
+          <div>
+            <strong><i class="fa-solid fa-bolt" style="color:var(--brand-forest-green);"></i> Demo Credentials:</strong><br>
+            <code>aareen</code> / <code>password123</code> (ACM President)
+          </div>
+          <button type="button" class="btn btn-outline" style="padding:5px 10px; font-size:0.78rem;" onclick="fillDemo('student')">
+            Auto-Fill
+          </button>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div class="card-title"><i class="fa-solid fa-user-check" style="color:var(--brand-forest-green);"></i> Club Executive Access</div>
+          </div>
+          <form id="credentials" class="form-group">
+            <div class="input-field">
+              <label>Student Username</label>
+              <input name="username" id="stuUser" required autocomplete="username" placeholder="e.g. aareen">
+            </div>
+            <div class="input-field">
+              <label>Academic Roll Number (for new registration)</label>
+              <input name="rollNumber" id="stuRoll" placeholder="2025CSB001" autocomplete="off">
+            </div>
+            <div class="input-field">
+              <label>Password (at least 8 characters)</label>
+              <input name="password" id="stuPass" type="password" required autocomplete="current-password" placeholder="••••••••">
+            </div>
+            <div style="display:flex; gap:12px; margin-top:6px;">
+              <button class="btn btn-primary" value="login" style="flex:1;"><i class="fa-solid fa-right-to-bracket"></i> Sign In</button>
+              <button class="btn btn-secondary" value="register" style="flex:1;"><i class="fa-solid fa-user-plus"></i> Register</button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <!-- 2. Dean Form -->
+      <div id="deanAuthBox" style="display:none;">
+        <div class="demo-accounts-box">
+          <div>
+            <strong><i class="fa-solid fa-shield-halved" style="color:var(--brand-dean-navy);"></i> Dean Credentials:</strong><br>
+            Staff ID: <code>dean</code> | Key: <code>admin123</code>
+          </div>
+          <button type="button" class="btn btn-outline" style="padding:5px 10px; font-size:0.78rem;" onclick="fillDemo('dean')">
+            Auto-Fill
+          </button>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div class="card-title" style="color:var(--brand-dean-navy);">
+              <i class="fa-solid fa-building-columns"></i> Dean of Student Affairs Terminal
+            </div>
+          </div>
+          <form id="deanForm" class="form-group">
+            <div class="input-field">
+              <label>Administrator / Dean Staff ID</label>
+              <input name="staffId" id="deanUser" required autocomplete="username" placeholder="e.g. dean">
+            </div>
+            <div class="input-field">
+              <label>Security Key</label>
+              <input name="passcode" id="deanPass" type="password" required autocomplete="current-password" placeholder="••••••••">
+            </div>
+            <button class="btn btn-dean" style="margin-top:6px; width:100%;">
+              <i class="fa-solid fa-lock-open"></i> Access Dean Governance Console
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <!-- 3. Finance Form -->
+      <div id="financeAuthBox" style="display:none;">
+        <div class="demo-accounts-box">
+          <div>
+            <strong><i class="fa-solid fa-receipt" style="color:var(--brand-finance-amber);"></i> Finance Credentials:</strong><br>
+            Cashier ID: <code>finance</code> | PIN: <code>store123</code>
+          </div>
+          <button type="button" class="btn btn-outline" style="padding:5px 10px; font-size:0.78rem;" onclick="fillDemo('finance')">
+            Auto-Fill
+          </button>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div class="card-title" style="color:var(--brand-finance-amber);">
+              <i class="fa-solid fa-vault"></i> University Finance & Bursar Desk
+            </div>
+          </div>
+          <form id="financeForm" class="form-group">
+            <div class="input-field">
+              <label>Cashier / Officer Staff ID</label>
+              <input name="staffId" id="finUser" required autocomplete="username" placeholder="e.g. finance">
+            </div>
+            <div class="input-field">
+              <label>Treasury Access PIN</label>
+              <input name="passcode" id="finPass" type="password" required autocomplete="current-password" placeholder="••••••••">
+            </div>
+            <button class="btn btn-finance" style="margin-top:6px; width:100%;">
+              <i class="fa-solid fa-key"></i> Open Treasury Disbursement Terminal
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    const byId = id => document.getElementById(id);
+    let csrfToken = "";
+
+    function applyTheme(theme) {
+      document.documentElement.setAttribute("data-theme", theme);
+      const btn = byId("themeToggleBtn");
+      if (!btn) return;
+      btn.innerHTML = theme === "dark"
+        ? '<i class="fa-solid fa-sun" style="color:#FBBF24;"></i> <span>Light</span>'
+        : '<i class="fa-solid fa-moon"></i> <span>Dark</span>';
+    }
+
+    function initTheme() {
+      const saved = localStorage.getItem("campus_portal_theme");
+      const prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+      applyTheme(saved || (prefersDark ? "dark" : "light"));
+      byId("themeToggleBtn").onclick = () => {
+        const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+        applyTheme(next);
+        localStorage.setItem("campus_portal_theme", next);
+      };
+    }
+
+    const tabs = [
+      { role: "student", btn: byId("tabStudent"), box: byId("studentAuthBox"), title: "Student Club Grants", sub: "Club executive grant application and event budget governance" },
+      { role: "dean", btn: byId("tabDean"), box: byId("deanAuthBox"), title: "Dean of Student Affairs", sub: "University budget triage, atomic escrow commitments, and grant adjudication" },
+      { role: "finance", btn: byId("tabFinance"), box: byId("financeAuthBox"), title: "University Finance Desk", sub: "Physical cash/cheque disbursement counter and OTP validation" }
+    ];
+
+    function activateRole(role) {
+      tabs.forEach(t => {
+        const active = t.role === role;
+        t.btn.classList.toggle("active", active);
+        t.box.style.display = active ? "block" : "none";
+        if (active) {
+          byId("authHeaderTitle").textContent = t.title;
+          byId("authHeaderSub").textContent = t.sub;
+        }
+      });
+      byId("status").textContent = "";
+    }
+
+    tabs.forEach(t => { t.btn.onclick = () => activateRole(t.role); });
+
+    window.fillDemo = function(role) {
+      if (role === "student") {
+        byId("stuUser").value = "aareen";
+        byId("stuPass").value = "password123";
+      } else if (role === "dean") {
+        byId("deanUser").value = "dean";
+        byId("deanPass").value = "admin123";
+      } else if (role === "finance") {
+        byId("finUser").value = "finance";
+        byId("finPass").value = "store123";
+      }
+    };
+
+    async function api(path, method = "GET", body) {
+      const headers = {};
+      if (method !== "GET") headers["X-CSRF-TOKEN"] = csrfToken;
+      if (body && !(body instanceof URLSearchParams)) {
+        headers["Content-Type"] = "application/json";
+        body = JSON.stringify(body);
+      }
+      const res = await fetch(path, { method, headers, body });
+      if (!res.ok) {
+        let msg = "";
+        try { msg = (await res.json()).message || ""; } catch (e) {}
+        throw Error(msg || "Authentication failed. Please check your credentials.");
+      }
+      return res.headers.get("content-type")?.includes("application/json") ? res.json() : null;
+    }
+
+    function handle(fn) {
+      return async event => {
+        event.preventDefault();
+        const statusEl = byId("status");
+        statusEl.classList.remove("success");
+        statusEl.textContent = "";
+        try {
+          await fn(event);
+        } catch (err) {
+          statusEl.textContent = err.message;
+        }
+      };
+    }
+
+    byId("credentials").onsubmit = handle(async event => {
+      const action = event.submitter?.value;
+      const data = Object.fromEntries(new FormData(event.target));
+      if (action === "register") {
+        const res = await api("/api/register", "POST", {
+          username: data.username,
+          password: data.password,
+          rollNumber: data.rollNumber
+        });
+        const statusEl = byId("status");
+        statusEl.classList.add("success");
+        statusEl.textContent = res?.message || "Registration submitted. Pending Admin/Dean approval before you can sign in.";
+        event.target.reset();
+        return;
+      }
+      const body = new URLSearchParams();
+      body.append("username", data.username);
+      body.append("password", data.password);
+      await api("/login", "POST", body);
+      window.location.href = "/";
+    });
+
+    byId("deanForm").onsubmit = handle(async event => {
+      const data = Object.fromEntries(new FormData(event.target));
+      await api("/api/staff-login", "POST", { staffId: data.staffId, passcode: data.passcode, role: "DEAN" });
+      window.location.href = "/";
+    });
+
+    byId("financeForm").onsubmit = handle(async event => {
+      const data = Object.fromEntries(new FormData(event.target));
+      await api("/api/staff-login", "POST", { staffId: data.staffId, passcode: data.passcode, role: "FINANCE" });
+      window.location.href = "/";
+    });
+
+    (async () => {
+      initTheme();
+      const params = new URLSearchParams(window.location.search);
+      const roleParam = params.get("role");
+      if (roleParam && ["student", "dean", "finance"].includes(roleParam)) {
+        activateRole(roleParam);
+      }
+      const session = await api("/api/session");
+      csrfToken = session.csrf;
+      if (session.username) {
+        window.location.href = "/";
+      }
+    })();
+  </script>
+</body>
+</html>

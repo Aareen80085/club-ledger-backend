@@ -1,0 +1,578 @@
+<mxfile host="app.diagrams.net" modified="2026-11-27T23:15:00.000Z" agent="Club-Ledger" version="24.7.17">
+  <diagram id="wbs" name="WBS">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1340" pageHeight="620" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="w_title" value="Club-Ledger: Work Breakdown Structure (37 Working Days)" style="text;html=1;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="20" width="600" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="W0" value="Club-Ledger Portal&#xa;(6 Work Packages - 37 Days)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0F2D4A;fontColor=#FFFFFF;strokeColor=#0F2D4A;fontStyle=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="520" y="70" width="260" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="W1" value="1.0 Planning &amp; SRS&#xa;(5 Days)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="180" width="190" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="ew_W1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;" edge="1" parent="1" source="W0" target="W1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="W1_T0" value="1.1 Problem &amp; Loophole Audit (2d)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8faf7;strokeColor=#82b366;fontSize=11;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="270" width="190" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="et_W1_T0" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;" edge="1" parent="1" source="W1" target="W1_T0">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="W1_T1" value="1.2 IEEE-830 SRS &amp; ER Model (2d)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8faf7;strokeColor=#82b366;fontSize=11;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="345" width="190" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="et_W1_T1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;" edge="1" parent="1" source="W1_T0" target="W1_T1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="W1_T2" value="1.3 Project WBS/PERT/COCOMO (1d)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8faf7;strokeColor=#82b366;fontSize=11;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="420" width="190" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="et_W1_T2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;" edge="1" parent="1" source="W1_T1" target="W1_T2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="W2" value="2.0 Backend &amp; Security&#xa;(8 Days)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="250" y="180" width="190" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="ew_W2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;" edge="1" parent="1" source="W0" target="W2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="W2_T0" value="2.1 7 JPA Entities &amp; Flyway SQL (3d)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8faf7;strokeColor=#82b366;fontSize=11;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="250" y="270" width="190" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="et_W2_T0" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;" edge="1" parent="1" source="W2" target="W2_T0">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="W2_T1" value="2.2 Spring Security, CSRF &amp; RateLimit (3d)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8faf7;strokeColor=#82b366;fontSize=11;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="250" y="345" width="190" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="et_W2_T1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;" edge="1" parent="1" source="W2_T0" target="W2_T1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="W2_T2" value="2.3 Admin User Approval Gate (2d)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8faf7;strokeColor=#82b366;fontSize=11;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="250" y="420" width="190" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="et_W2_T2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;" edge="1" parent="1" source="W2_T1" target="W2_T2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="W3" value="3.0 Grants &amp; Escrow Core&#xa;(8 Days)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="460" y="180" width="190" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="ew_W3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;" edge="1" parent="1" source="W0" target="W3">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="W3_T0" value="3.1 Officer &amp; Venue Collision Locks (3d)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8faf7;strokeColor=#82b366;fontSize=11;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="460" y="270" width="190" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="et_W3_T0" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;" edge="1" parent="1" source="W3" target="W3_T0">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="W3_T1" value="3.2 Pessimistic Escrow &amp; Delta Math (3d)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8faf7;strokeColor=#82b366;fontSize=11;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="460" y="345" width="190" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="et_W3_T1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;" edge="1" parent="1" source="W3_T0" target="W3_T1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="W3_T2" value="3.3 OTP Release &amp; 14d Reconciliation (2d)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8faf7;strokeColor=#82b366;fontSize=11;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="460" y="420" width="190" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="et_W3_T2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;" edge="1" parent="1" source="W3_T1" target="W3_T2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="W4" value="4.0 Frontend &amp; UX Polish&#xa;(7 Days)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="670" y="180" width="190" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="ew_W4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;" edge="1" parent="1" source="W0" target="W4">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="W4_T0" value="4.1 Landing Page &amp; Separate Login (2d)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8faf7;strokeColor=#82b366;fontSize=11;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="670" y="270" width="190" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="et_W4_T0" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;" edge="1" parent="1" source="W4" target="W4_T0">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="W4_T1" value="4.2 6-Step Wizard &amp; 50-Word Gate (2d)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8faf7;strokeColor=#82b366;fontSize=11;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="670" y="345" width="190" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="et_W4_T1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;" edge="1" parent="1" source="W4_T0" target="W4_T1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="W4_T2" value="4.3 Dark Mode &amp; Canvas Signature Pad (3d)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8faf7;strokeColor=#82b366;fontSize=11;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="670" y="420" width="190" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="et_W4_T2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;" edge="1" parent="1" source="W4_T1" target="W4_T2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="W5" value="5.0 Angular 20 Migration&#xa;(5 Days)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="880" y="180" width="190" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="ew_W5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;" edge="1" parent="1" source="W0" target="W5">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="W5_T0" value="5.1 Workspace, Proxy &amp; Services (2d)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8faf7;strokeColor=#82b366;fontSize=11;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="880" y="270" width="190" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="et_W5_T0" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;" edge="1" parent="1" source="W5" target="W5_T0">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="W5_T1" value="5.2 Standalone Components &amp; Guards (2d)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8faf7;strokeColor=#82b366;fontSize=11;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="880" y="345" width="190" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="et_W5_T1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;" edge="1" parent="1" source="W5_T0" target="W5_T1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="W5_T2" value="5.3 Design Token 1:1 Parity Check (1d)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8faf7;strokeColor=#82b366;fontSize=11;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="880" y="420" width="190" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="et_W5_T2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;" edge="1" parent="1" source="W5_T1" target="W5_T2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="W6" value="6.0 QA &amp; Cloud Deploy&#xa;(4 Days)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1090" y="180" width="190" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="ew_W6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;" edge="1" parent="1" source="W0" target="W6">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="W6_T0" value="6.1 MockMvc Tests &amp; Spec Doc (2d)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8faf7;strokeColor=#82b366;fontSize=11;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="1090" y="270" width="190" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="et_W6_T0" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;" edge="1" parent="1" source="W6" target="W6_T0">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="W6_T1" value="6.2 Supabase PostgreSQL Setup (1d)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8faf7;strokeColor=#82b366;fontSize=11;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="1090" y="345" width="190" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="et_W6_T1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;" edge="1" parent="1" source="W6_T0" target="W6_T1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="W6_T2" value="6.3 Render + Vercel Deployment (1d)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8faf7;strokeColor=#82b366;fontSize=11;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="1090" y="420" width="190" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="et_W6_T2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;" edge="1" parent="1" source="W6_T1" target="W6_T2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="gantt" name="10-Week Gantt Chart">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1240" pageHeight="560" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="g_title" value="Club-Ledger: 10-Week Project Gantt Chart" style="text;html=1;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="20" width="520" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="gh_task" value="Work Package / Activity (Owner)" style="rounded=0;fillColor=#0F2D4A;fontColor=#FFF;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="70" width="340" height="36" as="geometry"/>
+        </mxCell>
+        <mxCell id="gh_w1" value="W1" style="rounded=0;fillColor=#0F2D4A;fontColor=#FFF;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="380" y="70" width="80" height="36" as="geometry"/>
+        </mxCell>
+        <mxCell id="gh_w2" value="W2" style="rounded=0;fillColor=#0F2D4A;fontColor=#FFF;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="460" y="70" width="80" height="36" as="geometry"/>
+        </mxCell>
+        <mxCell id="gh_w3" value="W3" style="rounded=0;fillColor=#0F2D4A;fontColor=#FFF;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="540" y="70" width="80" height="36" as="geometry"/>
+        </mxCell>
+        <mxCell id="gh_w4" value="W4" style="rounded=0;fillColor=#0F2D4A;fontColor=#FFF;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="620" y="70" width="80" height="36" as="geometry"/>
+        </mxCell>
+        <mxCell id="gh_w5" value="W5" style="rounded=0;fillColor=#0F2D4A;fontColor=#FFF;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="700" y="70" width="80" height="36" as="geometry"/>
+        </mxCell>
+        <mxCell id="gh_w6" value="W6" style="rounded=0;fillColor=#0F2D4A;fontColor=#FFF;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="780" y="70" width="80" height="36" as="geometry"/>
+        </mxCell>
+        <mxCell id="gh_w7" value="W7" style="rounded=0;fillColor=#0F2D4A;fontColor=#FFF;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="860" y="70" width="80" height="36" as="geometry"/>
+        </mxCell>
+        <mxCell id="gh_w8" value="W8" style="rounded=0;fillColor=#0F2D4A;fontColor=#FFF;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="940" y="70" width="80" height="36" as="geometry"/>
+        </mxCell>
+        <mxCell id="gh_w9" value="W9" style="rounded=0;fillColor=#0F2D4A;fontColor=#FFF;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1020" y="70" width="80" height="36" as="geometry"/>
+        </mxCell>
+        <mxCell id="gh_w10" value="W10" style="rounded=0;fillColor=#0F2D4A;fontColor=#FFF;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1100" y="70" width="80" height="36" as="geometry"/>
+        </mxCell>
+        <mxCell id="gr_0" value="1. Requirements, SRS &amp; ER Modeling (Lead)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAF7;strokeColor=#CBD5E1;align=left;spacingLeft=8;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="40" y="112" width="340" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="gb_bg_0" value="" style="rounded=0;fillColor=#F8FAF7;strokeColor=#E2E8F0;" vertex="1" parent="1">
+          <mxGeometry x="380" y="112" width="800" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="gbar_0" value="W1-W2" style="rounded=1;fillColor=#3B82F6;fontColor=#FFFFFF;strokeColor=none;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="384" y="118" width="152" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="gr_1" value="2. Spring Boot Entities, Flyway &amp; H2/Postgres (Backend)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;spacingLeft=8;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="40" y="156" width="340" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="gb_bg_1" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=#E2E8F0;" vertex="1" parent="1">
+          <mxGeometry x="380" y="156" width="800" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="gbar_1" value="W2-W4" style="rounded=1;fillColor=#10B981;fontColor=#FFFFFF;strokeColor=none;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="464" y="162" width="232" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="gr_2" value="3. Security, CSRF, RateLimit &amp; Admin Approval (Backend)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAF7;strokeColor=#CBD5E1;align=left;spacingLeft=8;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="40" y="200" width="340" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="gb_bg_2" value="" style="rounded=0;fillColor=#F8FAF7;strokeColor=#E2E8F0;" vertex="1" parent="1">
+          <mxGeometry x="380" y="200" width="800" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="gbar_2" value="W3-W5" style="rounded=1;fillColor=#10B981;fontColor=#FFFFFF;strokeColor=none;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="544" y="206" width="232" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="gr_3" value="4. Proposal Locks, Escrow &amp; OTP Disbursement (Backend)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;spacingLeft=8;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="40" y="244" width="340" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="gb_bg_3" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=#E2E8F0;" vertex="1" parent="1">
+          <mxGeometry x="380" y="244" width="800" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="gbar_3" value="W4-W6" style="rounded=1;fillColor=#059669;fontColor=#FFFFFF;strokeColor=none;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="624" y="250" width="232" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="gr_4" value="5. 6-Step Wizard, 50-Word Gate &amp; Signature Pad (Frontend)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAF7;strokeColor=#CBD5E1;align=left;spacingLeft=8;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="40" y="288" width="340" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="gb_bg_4" value="" style="rounded=0;fillColor=#F8FAF7;strokeColor=#E2E8F0;" vertex="1" parent="1">
+          <mxGeometry x="380" y="288" width="800" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="gbar_4" value="W5-W7" style="rounded=1;fillColor=#F59E0B;fontColor=#FFFFFF;strokeColor=none;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="704" y="294" width="232" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="gr_5" value="6. Landing Page, Separate Login &amp; Dark Mode (Frontend)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;spacingLeft=8;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="40" y="332" width="340" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="gb_bg_5" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=#E2E8F0;" vertex="1" parent="1">
+          <mxGeometry x="380" y="332" width="800" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="gbar_5" value="W6-W8" style="rounded=1;fillColor=#F59E0B;fontColor=#FFFFFF;strokeColor=none;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="784" y="338" width="232" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="gr_6" value="7. Angular 20 Standalone Migration (Frontend)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAF7;strokeColor=#CBD5E1;align=left;spacingLeft=8;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="40" y="376" width="340" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="gb_bg_6" value="" style="rounded=0;fillColor=#F8FAF7;strokeColor=#E2E8F0;" vertex="1" parent="1">
+          <mxGeometry x="380" y="376" width="800" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="gbar_6" value="W7-W9" style="rounded=1;fillColor=#8B5CF6;fontColor=#FFFFFF;strokeColor=none;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="864" y="382" width="232" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="gr_7" value="8. JUnit/MockMvc Tests &amp; Test Case Spec (QA)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;spacingLeft=8;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="40" y="420" width="340" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="gb_bg_7" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=#E2E8F0;" vertex="1" parent="1">
+          <mxGeometry x="380" y="420" width="800" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="gbar_7" value="W8-W9" style="rounded=1;fillColor=#EC4899;fontColor=#FFFFFF;strokeColor=none;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="944" y="426" width="152" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="gr_8" value="9. Supabase, Render &amp; Vercel Deployment (DevOps)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAF7;strokeColor=#CBD5E1;align=left;spacingLeft=8;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="40" y="464" width="340" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="gb_bg_8" value="" style="rounded=0;fillColor=#F8FAF7;strokeColor=#E2E8F0;" vertex="1" parent="1">
+          <mxGeometry x="380" y="464" width="800" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="gbar_8" value="W9-W10" style="rounded=1;fillColor=#EF4444;fontColor=#FFFFFF;strokeColor=none;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1024" y="470" width="152" height="26" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="pert" name="PERT Network">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1280" pageHeight="500" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="p_title" value="Club-Ledger: PERT Network (Critical Path: A -&gt; B -&gt; C -&gt; E -&gt; F -&gt; H -&gt; I -&gt; K | Te = 10.0 Weeks, SD = 0.9 Weeks)" style="text;html=1;fontSize=16;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="20" width="1080" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="A" value="A: SRS &amp; Loophole Audit&#xa;Te=1.0w (0.5, 1.0, 1.5)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEE2E2;strokeColor=#DC2626;strokeWidth=2;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="40" y="220" width="165" height="65" as="geometry"/>
+        </mxCell>
+        <mxCell id="B" value="B: Schema &amp; Flyway&#xa;Te=1.2w (1.0, 1.1, 1.8)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEE2E2;strokeColor=#DC2626;strokeWidth=2;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="240" y="220" width="165" height="65" as="geometry"/>
+        </mxCell>
+        <mxCell id="C" value="C: Auth &amp; Admin Gate&#xa;Te=1.5w (1.0, 1.5, 2.0)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEE2E2;strokeColor=#DC2626;strokeWidth=2;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="440" y="220" width="165" height="65" as="geometry"/>
+        </mxCell>
+        <mxCell id="D" value="D: Public Landing &amp; UI&#xa;Te=1.0w (0.8, 1.0, 1.2)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E0F2FE;strokeColor=#0284C7;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="440" y="90" width="165" height="65" as="geometry"/>
+        </mxCell>
+        <mxCell id="E" value="E: Escrow &amp; Venue Locks&#xa;Te=1.8w (1.2, 1.8, 2.4)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEE2E2;strokeColor=#DC2626;strokeWidth=2;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="650" y="220" width="165" height="65" as="geometry"/>
+        </mxCell>
+        <mxCell id="F" value="F: Wizard &amp; Signature Pad&#xa;Te=1.5w (1.0, 1.5, 2.0)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEE2E2;strokeColor=#DC2626;strokeWidth=2;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="860" y="220" width="165" height="65" as="geometry"/>
+        </mxCell>
+        <mxCell id="G" value="G: Finance OTP Counter&#xa;Te=1.0w (0.5, 1.0, 1.5)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E0F2FE;strokeColor=#0284C7;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="650" y="360" width="165" height="65" as="geometry"/>
+        </mxCell>
+        <mxCell id="H" value="H: Angular 20 Migration&#xa;Te=1.3w (1.0, 1.2, 2.0)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEE2E2;strokeColor=#DC2626;strokeWidth=2;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="860" y="360" width="165" height="65" as="geometry"/>
+        </mxCell>
+        <mxCell id="I" value="I: MockMvc &amp; E2E QA&#xa;Te=1.0w (0.8, 1.0, 1.2)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEE2E2;strokeColor=#DC2626;strokeWidth=2;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1070" y="220" width="165" height="65" as="geometry"/>
+        </mxCell>
+        <mxCell id="K" value="K: Supabase/Render/Vercel&#xa;Te=0.7w (0.5, 0.7, 1.0)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEE2E2;strokeColor=#DC2626;strokeWidth=2;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1070" y="360" width="165" height="65" as="geometry"/>
+        </mxCell>
+        <mxCell id="pe_0" value="CP" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#DC2626;strokeWidth=2;endArrow=classic;" edge="1" parent="1" source="A" target="B">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="pe_1" value="CP" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#DC2626;strokeWidth=2;endArrow=classic;" edge="1" parent="1" source="B" target="C">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="pe_2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#64748B;endArrow=classic;" edge="1" parent="1" source="B" target="D">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="pe_3" value="CP" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#DC2626;strokeWidth=2;endArrow=classic;" edge="1" parent="1" source="C" target="E">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="pe_4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#64748B;endArrow=classic;" edge="1" parent="1" source="C" target="G">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="pe_5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#64748B;endArrow=classic;" edge="1" parent="1" source="D" target="F">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="pe_6" value="CP" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#DC2626;strokeWidth=2;endArrow=classic;" edge="1" parent="1" source="E" target="F">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="pe_7" value="CP" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#DC2626;strokeWidth=2;endArrow=classic;" edge="1" parent="1" source="F" target="H">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="pe_8" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#64748B;endArrow=classic;" edge="1" parent="1" source="G" target="H">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="pe_9" value="CP" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#DC2626;strokeWidth=2;endArrow=classic;" edge="1" parent="1" source="H" target="I">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="pe_10" value="CP" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#DC2626;strokeWidth=2;endArrow=classic;" edge="1" parent="1" source="I" target="K">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="cocomo-basic" name="COCOMO Basic &amp; Intermediate">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="700" pageHeight="580" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="cb_title" value="Club-Ledger: Basic &amp; Intermediate COCOMO Effort Estimation" style="text;html=1;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="20" width="720" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="cb_box1" value="1. Codebase Size (Measured in club-ledger)&#xa;- Java Backend &amp; Tests (Portal, PortalApi, Records, PortalTest): 1,787 LOC (~1.8 KLOC)&#xa;- Web Frontend (index.html, login.html, portal.js, Angular): 4,699 LOC (~2.3 effective KLOC)&#xa;- SQL Migrations (V1__init.sql, supabase_seed.sql): ~0.1 KLOC&#xa;Total Effective Size = 4.2 KLOC" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F0F9FF;strokeColor=#0284C7;align=left;spacingLeft=14;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="75" width="580" height="150" as="geometry"/>
+        </mxCell>
+        <mxCell id="cb_box2" value="2. Mode &amp; Cost Drivers (Semi-Detached Mode)&#xa;- Constants: a = 3.0, b = 1.12, c = 2.5, d = 0.35&#xa;- Effort Adjustment Factor (EAF): 1.28&#xa;  (High Reliability RELY=1.15 for Escrow/OTP, Tool Use TOOL=0.91, Security SEC=1.22)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#D97706;align=left;spacingLeft=14;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="245" width="580" height="130" as="geometry"/>
+        </mxCell>
+        <mxCell id="cb_box3" value="3. Computed Estimates&#xa;- Nominal Effort: E_nom = 3.0 * (4.2)^1.12 = 14.98 Person-Months&#xa;- Adjusted Effort: E = 14.98 * 1.28 = 19.17 Person-Months&#xa;- Development Time: TDEV = 2.5 * (19.17)^0.35 = 7.03 Months&#xa;- Average Staffing: P = E / TDEV = 2.73 Developers (~3 team members)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DCFCE7;strokeColor=#16A34A;align=left;spacingLeft=14;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="395" width="580" height="145" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="cocomo-op" name="COCOMO II Object Points">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="780" pageHeight="540" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="co_title" value="Club-Ledger: COCOMO II Application Composition (Object Points)" style="text;html=1;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="20" width="760" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="co_t1" value="Object Type Summary (From Club-Ledger Inventory)&#xa;- Screens / Views (6): Landing, Login, Student Feed, 6-Step Wizard, Dean Console, Finance Desk -&gt; 14 OP&#xa;- Reports / Dossiers (3): 7-Section Official Dossier, Treasury Metrics Summary, Reconciliation Log -&gt; 15 OP&#xa;- 3GL Components / Services (14): Spring Controllers, JPA Repositories, Guards, Escrow &amp; OTP Engines -&gt; 140 OP&#xa;Total Object Points (OP) = 169 OP" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F0F9FF;strokeColor=#0284C7;align=left;spacingLeft=14;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="75" width="680" height="145" as="geometry"/>
+        </mxCell>
+        <mxCell id="co_t2" value="Productivity &amp; Reuse Calculation&#xa;- Reuse Percentage (%reuse): 15% (Spring Security, Bootstrap/CSS tokens, Flyway templates)&#xa;- New Object Points: NOP = OP * (100 - %reuse) / 100 = 169 * 0.85 = 143.65 NOP&#xa;- Developer / Environment Productivity Rate (PROD): 13 (Nominal-High: Spring Boot + Angular CLI)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#D97706;align=left;spacingLeft=14;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="240" width="680" height="130" as="geometry"/>
+        </mxCell>
+        <mxCell id="co_t3" value="Final COCOMO II Effort Result&#xa;- Effort (Person-Months) = NOP / PROD = 143.65 / 13 = 11.05 Person-Months&#xa;- With 3-Developer College Team: ~3.7 Calendar Months (~15 Weeks)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DCFCE7;strokeColor=#16A34A;align=left;spacingLeft=14;fontStyle=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="40" y="390" width="680" height="110" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="obj-list" name="Object Point Inventory">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="880" pageHeight="600" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="ol_title" value="Club-Ledger: Object Point Inventory (23 Functional Objects = 169 OP)" style="text;html=1;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="20" width="760" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="oh_0" value="Object Category" style="rounded=0;fillColor=#0F2D4A;fontColor=#FFF;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="70" width="170" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="oh_1" value="Component / Artifact Name" style="rounded=0;fillColor=#0F2D4A;fontColor=#FFF;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="210" y="70" width="380" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="oh_2" value="Complexity" style="rounded=0;fillColor=#0F2D4A;fontColor=#FFF;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="590" y="70" width="120" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="oh_3" value="Weight (OP)" style="rounded=0;fillColor=#0F2D4A;fontColor=#FFF;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="710" y="70" width="110" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="o_0_0" value="Screen" style="rounded=0;fillColor=#F8FAF7;strokeColor=#CBD5E1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="40" y="108" width="170" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="o_0_1" value="Public Landing Page &amp; FAQ Accordion" style="rounded=0;fillColor=#F8FAF7;strokeColor=#CBD5E1;align=left;spacingLeft=8;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="210" y="108" width="380" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="o_0_2" value="Simple" style="rounded=0;fillColor=#F8FAF7;strokeColor=#CBD5E1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="590" y="108" width="120" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="o_0_3" value="1" style="rounded=0;fillColor=#F8FAF7;strokeColor=#CBD5E1;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="710" y="108" width="110" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="o_1_0" value="Screen" style="rounded=0;fillColor=#FFFFFF;strokeColor=#CBD5E1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="40" y="142" width="170" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="o_1_1" value="3-Role Login &amp; Registration Page" style="rounded=0;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;spacingLeft=8;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="210" y="142" width="380" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="o_1_2" value="Medium" style="rounded=0;fillColor=#FFFFFF;strokeColor=#CBD5E1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="590" y="142" width="120" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="o_1_3" value="2" style="rounded=0;fillColor=#FFFFFF;strokeColor=#CBD5E1;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="710" y="142" width="110" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="o_2_0" value="Screen" style="rounded=0;fillColor=#F8FAF7;strokeColor=#CBD5E1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="40" y="176" width="170" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="o_2_1" value="Student Dashboard &amp; Proposals Feed" style="rounded=0;fillColor=#F8FAF7;strokeColor=#CBD5E1;align=left;spacingLeft=8;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="210" y="176" width="380" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="o_2_2" value="Medium" style="rounded=0;fillColor=#F8FAF7;strokeColor=#CBD5E1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="590" y="176" width="120" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="o_2_3" value="2" style="rounded=0;fillColor=#F8FAF7;strokeColor=#CBD5E1;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="710" y="176" width="110" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="o_3_0" value="Screen" style="rounded=0;fillColor=#FFFFFF;strokeColor=#CBD5E1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="40" y="210" width="170" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="o_3_1" value="6-Step Grant Application Wizard (50-Word Gate)" style="rounded=0;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;spacingLeft=8;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="210" y="210" width="380" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="o_3_2" value="Difficult" style="rounded=0;fillColor=#FFFFFF;strokeColor=#CBD5E1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="590" y="210" width="120" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="o_3_3" value="3" style="rounded=0;fillColor=#FFFFFF;strokeColor=#CBD5E1;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="710" y="210" width="110" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="o_4_0" value="Screen" style="rounded=0;fillColor=#F8FAF7;strokeColor=#CBD5E1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="40" y="244" width="170" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="o_4_1" value="Dean Console + User Approvals + Adjustment Modal" style="rounded=0;fillColor=#F8FAF7;strokeColor=#CBD5E1;align=left;spacingLeft=8;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="210" y="244" width="380" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="o_4_2" value="Difficult" style="rounded=0;fillColor=#F8FAF7;strokeColor=#CBD5E1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="590" y="244" width="120" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="o_4_3" value="3" style="rounded=0;fillColor=#F8FAF7;strokeColor=#CBD5E1;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="710" y="244" width="110" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="o_5_0" value="Screen" style="rounded=0;fillColor=#FFFFFF;strokeColor=#CBD5E1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="40" y="278" width="170" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="o_5_1" value="Finance &amp; Bursar OTP Disbursement Table" style="rounded=0;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;spacingLeft=8;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="210" y="278" width="380" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="o_5_2" value="Difficult" style="rounded=0;fillColor=#FFFFFF;strokeColor=#CBD5E1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="590" y="278" width="120" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="o_5_3" value="3" style="rounded=0;fillColor=#FFFFFF;strokeColor=#CBD5E1;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="710" y="278" width="110" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="o_6_0" value="Report" style="rounded=0;fillColor=#F8FAF7;strokeColor=#CBD5E1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="40" y="312" width="170" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="o_6_1" value="7-Section Printable Official Proposal Dossier" style="rounded=0;fillColor=#F8FAF7;strokeColor=#CBD5E1;align=left;spacingLeft=8;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="210" y="312" width="380" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="o_6_2" value="Difficult" style="rounded=0;fillColor=#F8FAF7;strokeColor=#CBD5E1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="590" y="312" width="120" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="o_6_3" value="8" style="rounded=0;fillColor=#F8FAF7;strokeColor=#CBD5E1;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="710" y="312" width="110" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="o_7_0" value="Report" style="rounded=0;fillColor=#FFFFFF;strokeColor=#CBD5E1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="40" y="346" width="170" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="o_7_1" value="Semester Treasury Pool Metrics Summary" style="rounded=0;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;spacingLeft=8;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="210" y="346" width="380" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="o_7_2" value="Medium" style="rounded=0;fillColor=#FFFFFF;strokeColor=#CBD5E1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="590" y="346" width="120" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="o_7_3" value="5" style="rounded=0;fillColor=#FFFFFF;strokeColor=#CBD5E1;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="710" y="346" width="110" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="o_8_0" value="Report" style="rounded=0;fillColor=#F8FAF7;strokeColor=#CBD5E1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="40" y="380" width="170" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="o_8_1" value="Post-Event 14-Day Reconciliation Record" style="rounded=0;fillColor=#F8FAF7;strokeColor=#CBD5E1;align=left;spacingLeft=8;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="210" y="380" width="380" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="o_8_2" value="Simple" style="rounded=0;fillColor=#F8FAF7;strokeColor=#CBD5E1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="590" y="380" width="120" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="o_8_3" value="2" style="rounded=0;fillColor=#F8FAF7;strokeColor=#CBD5E1;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="710" y="380" width="110" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="o_9_0" value="3GL Component" style="rounded=0;fillColor=#FFFFFF;strokeColor=#CBD5E1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="40" y="414" width="170" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="o_9_1" value="Auth, Staff-Login, Register &amp; Session APIs (4)" style="rounded=0;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;spacingLeft=8;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="210" y="414" width="380" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="o_9_2" value="3GL" style="rounded=0;fillColor=#FFFFFF;strokeColor=#CBD5E1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="590" y="414" width="120" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="o_9_3" value="40" style="rounded=0;fillColor=#FFFFFF;strokeColor=#CBD5E1;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="710" y="414" width="110" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="o_10_0" value="3GL Component" style="rounded=0;fillColor=#F8FAF7;strokeColor=#CBD5E1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="40" y="448" width="170" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="o_10_1" value="Proposal CRUD, Venue Lock &amp; Delinquency Service (3)" style="rounded=0;fillColor=#F8FAF7;strokeColor=#CBD5E1;align=left;spacingLeft=8;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="210" y="448" width="380" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="o_10_2" value="3GL" style="rounded=0;fillColor=#F8FAF7;strokeColor=#CBD5E1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="590" y="448" width="120" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="o_10_3" value="30" style="rounded=0;fillColor=#F8FAF7;strokeColor=#CBD5E1;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="710" y="448" width="110" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="o_11_0" value="3GL Component" style="rounded=0;fillColor=#FFFFFF;strokeColor=#CBD5E1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="40" y="482" width="170" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="o_11_1" value="Dean Escrow, Adjustment, Signature &amp; User Approval (4)" style="rounded=0;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;spacingLeft=8;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="210" y="482" width="380" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="o_11_2" value="3GL" style="rounded=0;fillColor=#FFFFFF;strokeColor=#CBD5E1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="590" y="482" width="120" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="o_11_3" value="40" style="rounded=0;fillColor=#FFFFFF;strokeColor=#CBD5E1;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="710" y="482" width="110" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="o_12_0" value="3GL Component" style="rounded=0;fillColor=#F8FAF7;strokeColor=#CBD5E1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="40" y="516" width="170" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="o_12_1" value="Finance OTP Release, RateLimitFilter &amp; Backup (3)" style="rounded=0;fillColor=#F8FAF7;strokeColor=#CBD5E1;align=left;spacingLeft=8;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="210" y="516" width="380" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="o_12_2" value="3GL" style="rounded=0;fillColor=#F8FAF7;strokeColor=#CBD5E1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="590" y="516" width="120" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="o_12_3" value="30" style="rounded=0;fillColor=#F8FAF7;strokeColor=#CBD5E1;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="710" y="516" width="110" height="32" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

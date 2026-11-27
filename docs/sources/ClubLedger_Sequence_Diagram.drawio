@@ -1,0 +1,88 @@
+<mxfile host="app.diagrams.net" modified="2026-11-27T23:15:00.000Z" agent="Club-Ledger" version="24.7.17">
+  <diagram id="seq-main" name="Sequence Diagram">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1360" pageHeight="800" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="seq_title" value="Club-Ledger: End-to-End Grant Approval &amp; Disbursement Sequence" style="text;html=1;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="20" width="680" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="A1" value="Club Executive&#xa;(Student)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="60" y="70" width="150" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="A1_line" value="" style="shape=line;direction=south;html=1;dashed=1;strokeColor=#94a3b8;" vertex="1" parent="1">
+          <mxGeometry x="130" y="120" width="10" height="620" as="geometry"/>
+        </mxCell>
+        <mxCell id="A2" value="Angular / Web UI&#xa;(6-Step Wizard)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="270" y="70" width="150" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="A2_line" value="" style="shape=line;direction=south;html=1;dashed=1;strokeColor=#94a3b8;" vertex="1" parent="1">
+          <mxGeometry x="340" y="120" width="10" height="620" as="geometry"/>
+        </mxCell>
+        <mxCell id="A3" value="Spring Security&#xa;&amp; PortalApi" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="490" y="70" width="150" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="A3_line" value="" style="shape=line;direction=south;html=1;dashed=1;strokeColor=#94a3b8;" vertex="1" parent="1">
+          <mxGeometry x="560" y="120" width="10" height="620" as="geometry"/>
+        </mxCell>
+        <mxCell id="A4" value="PostgreSQL / H2&#xa;(Escrow Lock)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="710" y="70" width="150" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="A4_line" value="" style="shape=line;direction=south;html=1;dashed=1;strokeColor=#94a3b8;" vertex="1" parent="1">
+          <mxGeometry x="780" y="120" width="10" height="620" as="geometry"/>
+        </mxCell>
+        <mxCell id="A5" value="Dean / Admin&#xa;(Signature Modal)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="930" y="70" width="150" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="A5_line" value="" style="shape=line;direction=south;html=1;dashed=1;strokeColor=#94a3b8;" vertex="1" parent="1">
+          <mxGeometry x="1000" y="120" width="10" height="620" as="geometry"/>
+        </mxCell>
+        <mxCell id="A6" value="Finance Desk&#xa;(OTP Counter)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1140" y="70" width="150" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="A6_line" value="" style="shape=line;direction=south;html=1;dashed=1;strokeColor=#94a3b8;" vertex="1" parent="1">
+          <mxGeometry x="1210" y="120" width="10" height="620" as="geometry"/>
+        </mxCell>
+        <mxCell id="m_0" value="1. Register Student -&gt; PENDING (Admin approval required before login)" style="endArrow=classic;html=1;rounded=0;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="135" y="160" width="430" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="m_1" value="2. Approve Student Registration (accountStatus = APPROVED)" style="endArrow=classic;html=1;rounded=0;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="565" y="205" width="440" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="m_2" value="3. Fill 6-Step Wizard (50-word checks) &amp; Submit Proposal" style="endArrow=classic;html=1;rounded=0;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="135" y="255" width="210" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="m_3" value="4. POST /api/proposals (X-CSRF-TOKEN)" style="endArrow=classic;html=1;rounded=0;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="345" y="300" width="220" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="m_4" value="5. Verify ClubOfficer, Venue Lock &amp; 14d Delinquency" style="endArrow=classic;html=1;rounded=0;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="565" y="345" width="220" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="m_5" value="6. 201 Created (status = SUBMITTED)" style="endArrow=open;dashed=1;html=1;rounded=0;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="345" y="390" width="440" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="m_6" value="7. Adjust Grant, Draw/Auto-Sign PNG &amp; Approve" style="endArrow=classic;html=1;rounded=0;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="565" y="440" width="440" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="m_7" value="8. PESSIMISTIC_WRITE Escrow Lock + Save Signature + Gen 6-Digit OTP" style="endArrow=classic;html=1;rounded=0;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="565" y="485" width="220" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="m_8" value="9. 200 OK (status = APPROVED, OTP visible only to submitter)" style="endArrow=open;dashed=1;html=1;rounded=0;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="135" y="530" width="650" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="m_9" value="10. Present Student Roll # + 6-Digit Handover OTP at Counter" style="endArrow=classic;html=1;rounded=0;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="135" y="580" width="1080" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="m_10" value="11. POST /api/finance/disbursements/{id}/release (Verify OTP + Roll)" style="endArrow=classic;html=1;rounded=0;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="565" y="625" width="650" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="m_11" value="12. Move committed -&gt; disbursed (status = DISBURSED)" style="endArrow=classic;html=1;rounded=0;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="565" y="670" width="220" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="m_12" value="13. Submit 14-Day Post-Event Reconciliation (status = RECONCILED)" style="endArrow=open;dashed=1;html=1;rounded=0;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="135" y="715" width="650" height="30" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

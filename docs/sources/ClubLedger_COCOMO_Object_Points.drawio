@@ -1,0 +1,22 @@
+<mxfile host="app.diagrams.net" modified="2026-11-27T23:15:00.000Z" agent="Club-Ledger" version="24.7.17">
+  <diagram id="cocomo-op" name="COCOMO II Object Points">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="780" pageHeight="540" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="co_title" value="Club-Ledger: COCOMO II Application Composition (Object Points)" style="text;html=1;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="20" width="760" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="co_t1" value="Object Type Summary (From Club-Ledger Inventory)&#xa;- Screens / Views (6): Landing, Login, Student Feed, 6-Step Wizard, Dean Console, Finance Desk -&gt; 14 OP&#xa;- Reports / Dossiers (3): 7-Section Official Dossier, Treasury Metrics Summary, Reconciliation Log -&gt; 15 OP&#xa;- 3GL Components / Services (14): Spring Controllers, JPA Repositories, Guards, Escrow &amp; OTP Engines -&gt; 140 OP&#xa;Total Object Points (OP) = 169 OP" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F0F9FF;strokeColor=#0284C7;align=left;spacingLeft=14;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="75" width="680" height="145" as="geometry"/>
+        </mxCell>
+        <mxCell id="co_t2" value="Productivity &amp; Reuse Calculation&#xa;- Reuse Percentage (%reuse): 15% (Spring Security, Bootstrap/CSS tokens, Flyway templates)&#xa;- New Object Points: NOP = OP * (100 - %reuse) / 100 = 169 * 0.85 = 143.65 NOP&#xa;- Developer / Environment Productivity Rate (PROD): 13 (Nominal-High: Spring Boot + Angular CLI)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#D97706;align=left;spacingLeft=14;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="240" width="680" height="130" as="geometry"/>
+        </mxCell>
+        <mxCell id="co_t3" value="Final COCOMO II Effort Result&#xa;- Effort (Person-Months) = NOP / PROD = 143.65 / 13 = 11.05 Person-Months&#xa;- With 3-Developer College Team: ~3.7 Calendar Months (~15 Weeks)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DCFCE7;strokeColor=#16A34A;align=left;spacingLeft=14;fontStyle=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="40" y="390" width="680" height="110" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
