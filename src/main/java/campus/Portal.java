@@ -43,7 +43,30 @@ import java.util.logging.Logger;
 @SpringBootApplication
 @EnableScheduling
 public class Portal {
-    public static void main(String[] args) { SpringApplication.run(Portal.class, args); }
+    public static void main(String[] args) {
+        loadDotEnv();
+        SpringApplication.run(Portal.class, args);
+    }
+
+    private static void loadDotEnv() {
+        Path envPath = Path.of(".env");
+        if (Files.exists(envPath)) {
+            try {
+                for (String line : Files.readAllLines(envPath)) {
+                    String trimmed = line.trim();
+                    if (trimmed.isEmpty() || trimmed.startsWith("#")) continue;
+                    int eq = trimmed.indexOf('=');
+                    if (eq > 0) {
+                        String key = trimmed.substring(0, eq).trim();
+                        String val = trimmed.substring(eq + 1).trim();
+                        if (System.getenv(key) == null && System.getProperty(key) == null) {
+                            System.setProperty(key, val);
+                        }
+                    }
+                }
+            } catch (Exception ignored) {}
+        }
+    }
 
     @org.springframework.stereotype.Controller
     static class SpaController {
